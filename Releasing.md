@@ -42,6 +42,14 @@ $ reana-dev release-docker -c .
 $ reana-dev helm-upgrade-components
 ```
 
+**2.** Create new release tag locally, push release branch to GitHub, and clean your local GitHub Pages branch:
+
+```console
+$ reana-dev git-tag
+$ git clean -d -ff -x
+$ git push upstream master
+$ (git checkout gh-pages && git fetch upstream && git reset --hard upstream/gh-pages)
+
 **2.** Bump the chart version and release it:
 
 ```console
