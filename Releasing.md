@@ -54,8 +54,9 @@ $ (git checkout gh-pages && git fetch upstream && git reset --hard upstream/gh-p
 **3.** Bump the chart version and release it:
 
 ```console
-$ cr upload --help | grep release-name-template # check whether you have cr>1.0.0 version with mandatory --r-n-t option
+$ cr upload --help | grep release-name-template # check whether you have cr>1.0.0 version with --r-n-t flag
 $ reana-dev release-helm
+$ (git checkout gh-pages && git log -1 -p && git push upstream gh-pages)
 ```
 
 The new version will be visible in the [REANA Helm repository](https://reanahub.github.io/reana/) shortly after.
