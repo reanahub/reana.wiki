@@ -49,10 +49,12 @@ $ reana-dev git-tag
 $ git clean -d -ff -x
 $ git push upstream master
 $ (git checkout gh-pages && git fetch upstream && git reset --hard upstream/gh-pages)
+```
 
-**2.** Bump the chart version and release it:
+**3.** Bump the chart version and release it:
 
 ```console
+$ cr upload --help | grep release-name-template # check whether you have cr>1.0.0 version with mandatory --r-n-t option
 $ reana-dev release-helm
 ```
 
