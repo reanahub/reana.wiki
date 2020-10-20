@@ -28,9 +28,10 @@ $ reana-dev git-clean -c .
 $ reana-dev docker-build -c .
 ```
 
-**3.** Release the image(s)
+**3.** Tag and release the image(s)
 
 ```console
+$ reana-dev git-tag -c .
 $ reana-dev release-docker -c .
 ```
 
