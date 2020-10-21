@@ -46,7 +46,7 @@ $ reana-dev helm-upgrade-components
 **2.** Create new release tag locally, push release branch to GitHub, and clean your local GitHub Pages branch:
 
 ```console
-$ reana-dev git-tag
+$ reana-dev git-tag -c .
 $ git clean -d -ff -x
 $ git push upstream master
 $ (git checkout gh-pages && git fetch upstream && git reset --hard upstream/gh-pages)
