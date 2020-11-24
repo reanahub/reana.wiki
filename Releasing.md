@@ -10,7 +10,11 @@ As prerequisites to release:
 **1.** Release the package(s)
 
 ```console
-$ reana-dev release-pypi -c reana-db
+$ cd reana-db
+$ reana-dev git-tag -c .
+$ reana-dev release-pypi -c .
+$ git push upstream maint-0.7
+$ git push upstream tag 0.7.1
 ```
 
 ## Docker images
