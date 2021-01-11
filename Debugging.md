@@ -33,4 +33,4 @@ $ reana-dev cluster-deploy --mode=debug
 $ firefox http://localhost:31984
 ```
 
-![Debugging](https://github.com/reanahub/docs.reana.io/blob/master/docs/images/debugging.png)
+![Debugging](https://user-images.githubusercontent.com/4990025/104210174-d98e1f00-5432-11eb-9aa0-1d4447c79fa4.png)
