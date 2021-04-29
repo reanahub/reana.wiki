@@ -56,12 +56,15 @@ $ git push upstream master
 $ (git checkout gh-pages && git fetch upstream && git reset --hard upstream/gh-pages)
 ```
 
-**3.** Bump the chart version and release it:
+**3.** Bump the chart version and release it (`CR_TOKEN` should be a [GitHub personal token](https://github.com/settings/tokens) with `write:packages` permissions):
 
 ```console
+$ read -s CR_TOKEN
+$ export CR_TOKEN=$CR_TOKEN
 $ cr upload --help | grep release-name-template # check whether you have cr>1.0.0 version with --r-n-t flag
 $ reana-dev release-helm
 $ (git checkout gh-pages && git log -1 -p && git push upstream gh-pages)
 ```
+
 
 The new version will be visible in the [REANA Helm repository](https://reanahub.github.io/reana/) shortly after.
