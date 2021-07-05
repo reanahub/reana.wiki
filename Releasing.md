@@ -39,6 +39,8 @@ $ reana-dev git-tag -c .
 $ reana-dev release-docker -c .
 ```
 
+**4.** Push branch, tag to upstream and create GitHub release from tag with the content from CHANGES.rst.
+
 ## Helm Charts
 
 **1.** Upgrade to the latest cluster component versions:
