@@ -70,3 +70,5 @@ $ (git checkout gh-pages && git log -1 -p && git push upstream gh-pages && git c
 
 
 The new version will be visible in the [REANA Helm repository](https://reanahub.github.io/reana/) shortly after.
+
+**Note.** Remember to merge `docs.reana.io`'s `next` branch if appropriate to have the latest docs, as well as updating `blog.reana.io` and `www.reana.io`.
