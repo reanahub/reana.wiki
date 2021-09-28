@@ -28,7 +28,7 @@ $ workon reana
 (reana) $ pip install git+git://github.com/reanahub/reana.git#egg=reana
 ```
 
-**3.** Fork and clone all REANA source code repositories:
+**4.** Fork and clone all REANA source code repositories:
 
 ```console
 (reana) $ reana-dev git-fork -c CLUSTER # fork all listed repositories 
@@ -41,19 +41,19 @@ You can customize the browser by adding the `-b` flag, e.g. **macOS** users can 
 (reana) $ eval "$(reana-dev git-fork -c ALL -b open)"
 ```
 
-**4.** Create a new REANA cluster:
+**5.** Create a new REANA cluster:
 
 ```console
 (reana) $ reana-dev cluster-create
 ```
 
-**5.** Build all components:
+**6.** Build all components:
 
 ```console
 (reana) $ reana-dev cluster-build
 ```
 
-**6.** Deploy REANA:
+**7.** Deploy REANA:
 
 ```console
 (reana) $ reana-dev cluster-deploy \
@@ -61,7 +61,7 @@ You can customize the browser by adding the `-b` flag, e.g. **macOS** users can 
             --admin-password mysecretpassword
 ```
 
-**7.** Run an example by using helper script:
+**8.** Run an example by using helper script:
 
 ```console
 (reana) $ reana-dev run-example -c reana-demo-helloworld
