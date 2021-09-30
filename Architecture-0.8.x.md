@@ -2,9 +2,9 @@ This page describes details of REANA cluster architecture for version **0.8.x**.
 
 Notes:
 
-1. the information presented here should be programming language independent
+1. the information presented here **should** be programming language independent to focus on general architecture instead of a specific programming language
 
-## Workflow statuses and possible transitions
+## (WIP) Workflow statuses and possible transitions
 
 Table of workflow statuses and their corresponding value in the database:
 
@@ -18,3 +18,7 @@ Table of workflow statuses and their corresponding value in the database:
 | stopped     | 5 |
 | queued      | 6 | 
 | pending     | 7 | 
+
+## (WIP) Workflow scheduling
+
+## (WIP) Workflow logs collection and storage
