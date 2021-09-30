@@ -19,6 +19,12 @@ Table of workflow statuses and their corresponding value in the database:
 | queued      | 6 | 
 | pending     | 7 | 
 
+Transitions diagram:
+
+![Workflow transitions diagram](assets/workflow_statuses_transitions.png)
+
+[drawio](assets/workflow_statuses_transitions.drawio)
+
 ## (WIP) Workflow scheduling
 
 ## (WIP) Workflow logs collection and storage
