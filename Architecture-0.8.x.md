@@ -19,7 +19,7 @@ Table of workflow statuses and their corresponding value in the database:
 | queued      | 6 | 
 | pending     | 7 | 
 
-Diagram:
+Diagram of possible transitions:
 
 [drawio](assets/workflow_statuses_transitions.drawio)
 
