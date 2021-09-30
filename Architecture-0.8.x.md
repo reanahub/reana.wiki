@@ -4,7 +4,7 @@ Notes:
 
 1. the information presented here **should** be programming language independent to focus on general architecture instead of a specific programming language
 
-## (WIP) Workflow statuses and possible transitions
+## Workflow statuses and possible transitions
 
 Table of workflow statuses and their corresponding value in the database:
 
@@ -19,12 +19,12 @@ Table of workflow statuses and their corresponding value in the database:
 | queued      | 6 | 
 | pending     | 7 | 
 
-Transitions diagram:
-
-![Workflow transitions diagram](assets/workflow_statuses_transitions.png)
+Diagram:
 
 [drawio](assets/workflow_statuses_transitions.drawio)
 
+![Workflow transitions diagram](assets/workflow_statuses_transitions.png)
+
 ## (WIP) Workflow scheduling
 
-## (WIP) Workflow logs collection and storage
+## (WIP) Jobs logs collection and storage
