@@ -1,4 +1,4 @@
-Deploy REANA in debug mode:
+## Deploy REANA in debug mode:
 
 **1.** Create the cluster with the REANA source code mounted:
 
@@ -34,3 +34,14 @@ $ firefox http://localhost:31984
 ```
 
 ![Debugging](https://user-images.githubusercontent.com/4990025/104210174-d98e1f00-5432-11eb-9aa0-1d4447c79fa4.png)
+
+## reana-dev tips
+
+TODO: probably needs another space and better explanation but will be here for now
+
+Check branches:
+
+```bash
+$ reana-dev git-fetch -c ALL
+$ reana-dev git-status -c ALL | grep -v '@ master'
+```
