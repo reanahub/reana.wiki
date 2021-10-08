@@ -17,7 +17,7 @@ $ grep FROM r*/Dockerfile | awk '{print "docker pull " $NF}' | sort -u | sh
 ```
 $ cd reana-workflow-engine-serial
 $ grep 'pip-compile \-' requirements.txt | awk '{print substr($0,3) " -U"}' | sh
-$ git commit -a 'installation: bumped all dependencies'
+$ git commit -a -m 'installation: bumped all dependencies'
 ```
 
 **4.** Make sure the site runs well in production mode with all release branches:
