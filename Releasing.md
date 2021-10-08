@@ -8,13 +8,13 @@
 **2.** Upgrade the base docker images of REANA components:
 
 ```console
-$ cd src
+$ cd ~/mysrc/
 $ grep FROM r*/Dockerfile | awk '{print "docker pull " $NF}' | sort -u | sh
 ```
 
 **3.** Optionally, update all dependencies in cluster components:
 
-```
+```console
 $ cd reana-workflow-engine-serial
 $ grep 'pip-compile \-' requirements.txt | awk '{print substr($0,3) " -U"}' | sh
 $ git commit -a -m 'installation: bumped all dependencies'
