@@ -9,7 +9,7 @@
 
 ```console
 $ cd src
-$ grep FROM r*/Dockerfile | awk '{print "docker pull " $NF}' | sort -u | zh
+$ grep FROM r*/Dockerfile | awk '{print "docker pull " $NF}' | sort -u | sh
 ```
 
 **3.** Make sure the site runs well on all release branches:
