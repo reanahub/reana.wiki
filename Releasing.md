@@ -1,9 +1,9 @@
 ## Prerequisites
 
 **1.** Make sure that the release branch (e.g. `maint-0.7` for bug fixes or master for new versions) has to:
-    - Have a release commit as last commit
-    - Have a tag pointing to the last commit
-    - Pass the `reana-dev run-ci` test in production mode
+
+- have a release commit as the last commit
+- have a tag pointing to the last commit
 
 **2.** Upgrade the base docker images of REANA components:
 
@@ -12,7 +12,7 @@ $ cd src
 $ grep FROM r*/Dockerfile | awk '{print "docker pull " $NF}' | sort -u | sh
 ```
 
-**3.** Make sure the site runs well on all release branches:
+**3.** Make sure the site runs well in production mode with all release branches:
 
 ```console
 $ reana-dev git-status -c CLUSTER -c CLIENT -c reana
