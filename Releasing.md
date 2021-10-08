@@ -1,9 +1,25 @@
-As prerequisites to release:
+## Prerequisites
 
-- The release branch (e.g. `maint-0.7` for bug fixes or master for new versions) has to:
+**1.** Make sure that the release branch (e.g. `maint-0.7` for bug fixes or master for new versions) has to:
     - Have a release commit as last commit
     - Have a tag pointing to the last commit
     - Pass the `reana-dev run-ci` test in production mode
+
+**2.** Upgrade the base docker images of REANA components:
+
+```console
+$ cd src
+$ grep FROM r*/Dockerfile | awk '{print "docker pull " $NF}' | sort -u | zh
+```
+
+**3.** Make sure the site runs well on all release branches:
+
+```console
+$ reana-dev git-status -c CLUSTER -c CLIENT -c reana
+$ reana-dev run-ci -m /var/reana:/var/reana \
+     --exclude-components=r-a-krb5,r-a-vomsproxy -c r-d-helloworld \
+     --admin-email john.doe@example.org --admin-password xxxxxxxxx
+```
 
 ## Python packages
 
