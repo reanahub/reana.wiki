@@ -37,18 +37,27 @@ $ firefox http://localhost:31984
 
 ## `reana-dev` tips
 
-TODO: probably needs another space and better explanation but will be here for now
-
-Check branches:
+### Fetch upstream changes of cluster components
 
 ```bash
-$ reana-dev git-fetch -c ALL
-$ reana-dev git-status -c ALL | grep -v '@ master'
+$ reana-dev git-fetch -c CLUSTER
+```
+
+### Check status of cluster components
+
+```bash
+$ reana-dev git-status -c CLUSTER | grep -v '@ master'
+```
+
+### Sync local shared modules (r-commons and r-db) in all cluster components
+
+```bash
+$ reana-dev git-submodule --update
 ```
 
 ## Kubernetes tips
 
-Remove all runnings `run-batch` and `run-job`:
+### Remove all `run-batch` and `run-job` pods:
 
 ```bash
 kubectl delete jobs --all
