@@ -65,6 +65,13 @@ $ reana-dev release-docker -c .
 
 **4.** Push branch, tag to upstream and create GitHub release from tag with the content from CHANGES.rst.
 
+**Note.** If needed, remember to build and push the REANA-Job-Controller image with HTCondor and Slurm support.
+  ```console
+  $ reana-dev docker-build -c r-j-controller -b COMPUTE_BACKENDS=kubernetes,slurmcern,htcondorcern --no-cache
+  $ docker tag reanahub/reana-job-controller:latest reanahub/reana-job-controller-htcondorcern-slurmcern:0.8.0-alpha.6
+  $ docker push reanahub/reana-job-controller-htcondorcern-slurmcern:0.8.0-alpha.6
+  ```
+
 ## Helm Charts
 
 **1.** Upgrade to the latest cluster component versions:
