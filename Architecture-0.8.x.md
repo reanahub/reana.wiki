@@ -3,16 +3,16 @@ This page is **work in progress**.
 
 Notes:
 
-1. the information presented here **should** be programming language independent 
+1. the information presented here **tries** be programming language independent 
 to focus on general architecture instead of a specific programming language
 
-# Workflows
+# Workflow
 
 Each workflow is identified with a unique *UUID*.
 
 ## Workflow statuses and possible transitions
 
-Each workflow has a different statuses. Below you can find a table of workflow statuses 
+Each workflow has a different status. Below you can find a table of workflow statuses 
 and their corresponding values in the database:
 
 | Name        | Value |
@@ -34,18 +34,18 @@ Diagram of possible transitions:
 
 # Queues
 
-REANA is using queue system to pass messages between components.
+REANA is using a queue system to pass messages between components.
 
 Overview of the queues in REANA:
 
 | Name                | Description |
 | ------------------- |:-----------:|
-| jobs-status         | contains messages that update statuses and logs of running workflows |
+| jobs-status         | contains messages that update status and logs of running workflow |
 | workflow-submission | WIP |
 
 ## jobs-status queue
 
-- **publishers:** workflow engines like Yadage, CWL or Snakemake
+- **publishers:** workflow engines like Yadage, CWL, Serial or Snakemake
 - **consumers:** single jobs status consumer
 
 JSON schema of the message (WIP):
