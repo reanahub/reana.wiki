@@ -31,7 +31,7 @@
 - [[Build status]]
 - Queues
 - [[Workflow complexity]]
-- Workflow statuses
+- [[Workflow statuses]]
 
 **Technology tips and tricks**
 - Tips for Docker

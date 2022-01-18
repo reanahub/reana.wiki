@@ -1,37 +1,3 @@
-This page describes details of REANA cluster architecture for version **0.8.x**. 
-This page is **work in progress**.
-
-Notes:
-
-1. the information presented here **tries** be programming language independent 
-to focus on general architecture instead of a specific programming language
-
-# Workflow
-
-Each workflow is identified with a unique *UUID*.
-
-## Workflow statuses and possible transitions
-
-Each workflow has a different status. Below you can find a table of workflow statuses 
-and their corresponding values in the database:
-
-| Name        | Value | Description |
-| ----------- |:-----:| ----------- |
-| created     | 0     | To be Done |
-| running     | 1     | TBD |
-| finished    | 2     | TBD |
-| failed      | 3     | TBD |
-| deleted     | 4     | TBD |
-| stopped     | 5     | TBD |
-| queued      | 6     | TBD |
-| pending     | 7     | TBD |
-
-Diagram of possible transitions between different statuses:
-
-[drawio](assets/workflow_statuses_transitions.drawio)
-
-![Workflow transitions diagram](assets/workflow_statuses_transitions.png)
-
 # Queues
 
 REANA is using a queue system to pass messages between components.
