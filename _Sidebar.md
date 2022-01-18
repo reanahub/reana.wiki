@@ -30,7 +30,7 @@
 - Architecture
 - [[Build status]]
 - Queues
-- Workflow complexity
+- [[Workflow complexity]]
 - Workflow statuses
 
 **Technology tips and tricks**
