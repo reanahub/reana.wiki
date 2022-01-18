@@ -1,3 +1,9 @@
+## Contents
+
+1. <a href="#Using-wdb">Using wdb</a>
+
+## Using wdb
+
 This page provides example how to debug REANA cluster component internally,
 e.g. see the incoming API requests coming through micro services, thanks to
 [wdb](https://github.com/Kozea/wdb).
