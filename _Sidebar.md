@@ -29,7 +29,7 @@
 **Understanding code base**
 - Architecture
 - [[Build status]]
-- Queues
+- [[Queues]]
 - [[Workflow complexity]]
 - [[Workflow statuses]]
 

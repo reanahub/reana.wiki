@@ -1,4 +1,9 @@
-# Queues
+## Contents
+
+1. <a href="#About-queues">About queues</a>
+2. <a href="#job-status-queues">jobs-status queues</a>
+
+## About queues
 
 REANA is using a queue system to pass messages between components.
 
