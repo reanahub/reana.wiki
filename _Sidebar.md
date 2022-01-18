@@ -39,5 +39,5 @@
 - [[Tips for Kind]]
 - [[Tips for Kubernetes]]
 - Tips for OpenAPI
-- Tips for Python
+- [[Tips for Python]]
 - Tips for SQLAlchemy
