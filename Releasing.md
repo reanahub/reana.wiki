@@ -2,9 +2,8 @@
 
 1. <a href="#Prerequisites">Prerequisites</a>
 2. <a href="#Releasing-Python-packages">Releasing Python packages</a>
-2. <a href="#Releasing-Docker-images">Releasing Docker images</a>
-2. <a href="#Releasing-Helm-charts">Releasing Helm charts</a>
-
+3. <a href="#Releasing-Docker-images">Releasing Docker images</a>
+4. <a href="#Releasing-Helm-charts">Releasing Helm charts</a>
 
 ## Prerequisites
 
