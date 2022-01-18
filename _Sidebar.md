@@ -13,6 +13,7 @@
 - Reporting
 - Triaging
 - Developing
+- [[Debugging]]
 - Testing
 - Reviewing
 - Integrating
