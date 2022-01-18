@@ -1,6 +1,9 @@
-## Before you start
+## Contents
 
-### Read up about computational reproducibility
+1. <a href="#Read-up-about-computational-reproducibility">Read up about computational reproducibility</a>
+2. <a href="#Install-and-use-REANA-as-a-researcher">Install and use REANA as a researcher</a>
+
+## Read up about computational reproducibility
 
 Before you start with the REANA software development itself, it is important to
 familiarise yourself with the topics of open science, data preservation and
@@ -13,7 +16,7 @@ Amongst good overview papers to check out are:
 - [Reproducibility of scientific results in the EU](https://op.europa.eu/en/publication-detail/-/publication/6bc538ad-344f-11eb-b27b-01aa75ed71a1)
   (2020), European Commission, DOI 10.2777/341654, 30 pages.
 
-### Install and use REANA as a researcher
+## Install and use REANA as a researcher
 
 The next step is to familiarise yourself with REANA from the point of view of a
 researcher. You would consider REANA as a black box where you run computational
