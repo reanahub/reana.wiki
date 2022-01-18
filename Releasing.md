@@ -1,3 +1,11 @@
+## Contents
+
+1. <a href="#Prerequisites">Prerequisites</a>
+2. <a href="#Releasing-Python-packages">Releasing Python packages</a>
+2. <a href="#Releasing-Docker-images">Releasing Docker images</a>
+2. <a href="#Releasing-Helm-charts">Releasing Helm charts</a>
+
+
 ## Prerequisites
 
 **1.** Make sure that the release branch (e.g. `maint-0.7` for bug fixes or master for new versions) has to:
@@ -29,7 +37,7 @@ $ reana-dev run-ci -m /var/reana:/var/reana \
      --admin-email john.doe@example.org --admin-password xxxxxxxxx
 ```
 
-## Python packages
+## Releasing Python packages
 
 **1.** Release the package(s)
 
@@ -41,7 +49,7 @@ $ git push upstream maint-0.7
 $ git push upstream tag 0.7.1
 ```
 
-## Docker images
+## Releasing Docker images
 
 **1.** Clean your environment
 
@@ -72,7 +80,7 @@ $ reana-dev release-docker -c .
   $ docker push reanahub/reana-job-controller-htcondorcern-slurmcern:0.8.0-alpha.6
   ```
 
-## Helm Charts
+## Releasing Helm charts
 
 **1.** Upgrade to the latest cluster component versions:
 

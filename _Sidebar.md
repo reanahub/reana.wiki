@@ -16,7 +16,7 @@
 - Testing
 - Reviewing
 - Integrating
-- Releasing
+- [[Releasing]]
 
 **Team practices**
 - Communication
