@@ -3,7 +3,7 @@
 - [[Before you start]]
 
 **Getting started**
-- Setting up your system
+- [[Setting up your system]]
 - Cloning sources
 - Understanding branches
 - Using production-like development mode
