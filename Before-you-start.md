@@ -2,6 +2,7 @@
 
 1. <a href="#Read-up-about-computational-reproducibility">Read up about computational reproducibility</a>
 2. <a href="#Install-and-use-REANA-as-a-researcher">Install and use REANA as a researcher</a>
+3. <a href="#Next-steps">Next steps</a>
 
 ## Read up about computational reproducibility
 
@@ -48,8 +49,11 @@ Please do the following:
 5. Explore REANA web user interface on your local installation at
    https://localhost:40334.
 
+## Next steps
+
 Once you are comfortable using REANA as a black box on your laptop, run and
 modify example analyses as researcher would, we can proceed with exploring
 what's inside the box.
 
-Please see [[Setting up your system]] on how to start with REANA development.
+Please continue to [[Setting up your system]] in order to start with REANA
+developments.
