@@ -5,7 +5,7 @@
 **Getting started**
 - [[Setting up your system]]
 - [[Cloning sources]]
-- Using production-like development mode
+- [[Using production-like development mode]]
 - Using live-code-reload and debug mode
 
 **Issue lifecycle**
