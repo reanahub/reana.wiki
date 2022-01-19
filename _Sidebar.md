@@ -4,8 +4,7 @@
 
 **Getting started**
 - [[Setting up your system]]
-- Cloning sources
-- Understanding branches
+- [[Cloning sources]]
 - Using production-like development mode
 - Using live-code-reload and debug mode
 
