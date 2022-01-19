@@ -6,7 +6,7 @@
 - [[Setting up your system]]
 - [[Cloning sources]]
 - [[Using production-like development mode]]
-- Using live-code-reload and debug mode
+- [[Using live-code-reload and debug mode]]
 
 **Issue lifecycle**
 - Reporting

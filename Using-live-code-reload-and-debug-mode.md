@@ -1,0 +1,51 @@
+## Contents
+
+1. <a href="#About">About</a>
+2. <a href="#Create-cluster-in-debug-mode">Create cluster in debug mode</a>
+3. <a href="#Build-cluster-in-debug-mode">Build cluster in debug mode</a>
+4. <a href="#Using-debug-mode">Using debug mode</a>
+5. <a href="#Next-steps">Next steps</a>
+
+## About
+
+We know how to build and deploy REANA cluster from unreleased sources locally.
+This page shows how to deploy cluster with source code "mounted" in the cluster
+itself, so that we can perform code changes "live" and see the effects
+immediately inside the cluster.
+
+## Create cluster in debug mode
+
+The `reana-dev cluster-create` helper command contains a `mode` option that
+allows to deploy the cluster in various modes. We are concerned with `--mode
+debug` option here:
+
+```console
+(reana) $ reana-dev cluster-create -m /var/reana:/var/reana --mode debug
+```
+
+This will mount the source code directory into the cluster.
+
+## Build cluster in debug mode
+
+Similarly, you can build the cluster with `-b DEBUG=1` argument to switch
+debugging on. This variable is checked in the `Dockerfile` of cluster
+components, and, when switched on, will install component source in editable
+mode. This is basically doing `pip install -e .` behind the scenes, which
+allows for live code modifications.
+
+```console
+(reana) $ reana-dev cluster-build -b DEBUG=1
+```
+
+## Using debug mode
+
+That's all! You would then deploy and use the cluster as usual. If you'd like
+to start stepping through the code to confirm whether you can live-reload and
+debug code, please see the dedicated [[Debugging]] page.
+
+## Next steps
+
+Congratulations! You have successfully installed REANA from sources, be it in
+production mode or in debug mode. You may now start your REANA developer
+journey by taking up a first small task to practice our [[Developing]]
+processes.
