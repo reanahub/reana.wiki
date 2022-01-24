@@ -9,7 +9,7 @@
 - [[Using live-code-reload and debug mode]]
 
 **Issue lifecycle**
-- Reporting
+- [[Reporting]]
 - Triaging
 - Developing
 - [[Debugging]]
