@@ -26,7 +26,7 @@
 - Stand-ups
 
 **Understanding code base**
-- Architecture
+- [[Architecture]]
 - [[Build status]]
 - [[Queues]]
 - [[Workflow complexity]]
