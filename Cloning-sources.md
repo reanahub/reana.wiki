@@ -42,7 +42,9 @@ version 3.8. (Note that you can verify [reana-server's
 Dockerfile](https://github.com/reanahub/reana-server/blob/master/Dockerfile) to
 see whether this is still the current version.) Using the same version will
 help to ensure that any `*.pyc` or `.eggs` packages will be the same when
-mounting local file system into the containers.
+mounting local file system into the containers, or that we compile proper
+container package dependencies when using `pip-compile` outside of the
+container.
 
 We therefore specify Python 3.8 as the Python version to use for the `reana`
 virtual environment:
