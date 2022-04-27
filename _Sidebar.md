@@ -39,4 +39,5 @@
 - [[Tips for Kubernetes]]
 - Tips for OpenAPI
 - [[Tips for Python]]
+- [[Tips for RabbitMQ]]
 - Tips for SQLAlchemy
