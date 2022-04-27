@@ -1,8 +1,44 @@
 ## Contents
 
-1. <a href="#Black">Black</a>
-2. <a href="#Imports">Imports</a>
-2. <a href="#Flake8">Flake8</a>
+1. <a href="#Flask">Flask</a>
+2. <a href="#Pytest">Pytest</a>
+3. <a href="#SQLAlchemy">SQLAlchemy</a>
+4. <a href="#Alembic">Alembic</a>
+5. <a href="#Click">Click</a>
+6. <a href="#Black">Black</a>
+7. <a href="#Imports">Imports</a>
+8. <a href="#Flake8">Flake8</a>
+
+## Flask
+
+We are using [Flask](https://flask.palletsprojects.com/en/2.0.x/) web
+development framework. If you are not familiar with Flask, you can peruse a
+good tutorial such as Miguel Grinberg's [The Flask
+Mega-Tuturial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world).
+
+## Pytest
+
+We are using [pytest](https://docs.pytest.org/) framework for unit testing. You
+may want to peruse its getting started tutorial.
+
+All pytest-related fixtures and helpers are centralised in
+[pytest-reana](https://github.com/reanahub/pytest-reana) package.
+
+## SQLAlchemy
+
+For persistence, we are using [SQLAlchemy](https://www.sqlalchemy.org/). You
+may want to peruse its tutorial.
+
+## Alembic
+
+For database schema and model upgrades, we are using
+[Alembic](https://alembic.sqlalchemy.org/en/latest/tutorial.html). You may want
+to peruse its tutorial.
+
+## Click
+
+For creating command-line executables, parsing command-line arguments etc, we
+are using [click](https://click.palletsprojects.com/).
 
 ## Black
 
