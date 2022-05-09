@@ -10,7 +10,7 @@
 
 ## About
 
-REANA uses [github.com/reanahub(https://github.com/reanahub) organisation. The
+REANA uses [github.com/reanahub](https://github.com/reanahub) organisation. The
 source code is organised in many different repositories. In order to do
 full-scale REANA development, we should fork all the repositories and clone
 them locally. This page explains how to facilitate this work.
