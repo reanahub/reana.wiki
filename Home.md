@@ -40,8 +40,9 @@ fully encapsulate the computational environment.
 REANA allows researchers to launch multiple analysis runs with various input
 parameters, open interactive Jupyter notebooks on the workspace whilst the
 analysis is running, maintain and compare list of past runs, share results with
-colleagues over the web interface, and more. Thanks to the declarative
-programming approach and the support for multiple workflow engines and multiple
+colleagues over the web interface, and more. 
+
+Thanks to the declarative programming approach and the support for multiple workflow engines and multiple
 compute backends, REANA also allows using hybrid computational workflow
 paradigm where parts of the analysis is run on one compute backend whilst the
 other parts of the analysis are seamlessly dispatched to other compute backend
