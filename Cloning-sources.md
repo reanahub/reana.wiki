@@ -60,7 +60,7 @@ Python 3.8.12
 Let's install the `reana-dev` helper script into the newly created environment:
 
 ```console
-(reana) $ pip install git+git://github.com/reanahub/reana.git#egg=reana
+(reana) $ pip install git+https://github.com/reanahub/reana.git#egg=reana
 ```
 
 In order to simplify the authentication with GitHub, we set up SSH keys for
@@ -81,7 +81,7 @@ Assuming our GitHub user name is `johndoe`, the REANA convention uses
 Run the following one-liner to open browser tabs:
 
 ```console
-(reana) $ eval "$(reana-dev git-fork -c ALL) -b firefox"
+(reana) $ eval "$(reana-dev git-fork -c ALL -b firefox)"
 ```
 
 You can pass the desired browser command via `-b` argument. For macOS, you can
