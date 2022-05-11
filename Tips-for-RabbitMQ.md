@@ -32,7 +32,9 @@ as well as the database statuses for running/queued/pending workflows and fix
 the database statuses manually by UPDATE SQL commands should you purge the
 queue for a reason or another.
 
-## Acknowledge messages
+
+
+## Acknowledgement of messages
 
 If the queue is in a situation that one workflow is not starting and blocks the
 queue:
@@ -57,7 +59,19 @@ jobs-status     0       0
 The workflow WWWW is constantly requeued and not acknowledged and blocks the
 queue. The other workflows may not be starting due to lower priorities. In this
 case, it may be necessary to start another consumer and acknowledge the message
-about the WWWW workflow manually.
+about the WWWW workflow manually. You have two options.
+
+### Using queue-consume admin command (recommended)
+
+Refer to [reana-admin tool](https://github.com/reanahub/reana-server/tree/master/reana_server/reana_admin) and remove a message that keeping the queue busy using `queue-consume` command:
+
+```console
+$ kubectl exec -it deployment/reana-server -- bash
+> flask reana-admin queue-consume --help  # for more details
+> flask reana-admin queue-consume -q workflow-submission -i  # -i, interactive mode; you can choose which message to delete
+```
+
+### Create ad-hoc consumer
 
 Start a Python REPL in the scheduler container:
 
