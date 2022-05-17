@@ -78,7 +78,7 @@ non-assisted way by using the following one-liner:
 (reana) $ reana-dev run-ci -m /var/reana:/var/reana \
             -c r-d-helloworld \
             --exclude-components=r-a-krb5,r-a-vomsproxy \
-            --admin-email john.doe@cern.ch \
+            --admin-email john.doe@example.org \
             --admin-password mysecretpassword
 ```
 
