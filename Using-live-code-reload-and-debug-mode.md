@@ -34,13 +34,20 @@ mode. This is basically doing `pip install -e .` behind the scenes, which
 allows for live code modifications.
 
 ```console
-(reana) $ reana-dev cluster-build -b DEBUG=1
+(reana) $ reana-dev cluster-build --mode debug
+```
+
+## Deploy REANA in debug mode
+
+After the cluster is built, we can deploy REANA as follows:
+
+```console
+(reana) $ reana-dev cluster-deploy --admin-email john.doe@example.org --admin-password mysecretpassword --mode debug
 ```
 
 ## Using debug mode
 
-That's all! You would then deploy and use the cluster as usual. If you'd like
-to start stepping through the code to confirm whether you can live-reload and
+That's all! If you'd like to start stepping through the code to confirm whether you can live-reload and
 debug code, please see the dedicated [[Debugging]] page.
 
 ## Next steps
