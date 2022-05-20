@@ -54,19 +54,20 @@ REANA uses a rich set of labels that are useful to facilitate research.
 We are using unique label prefixes to identify topics of interest. Here is the
 overview of all REANA issue label prefixes:
 
-  - `auth/*` - labels related to authorisation and authentication (Kerberos, etc)
+  - `auth/*` - labels related to authorisation and authentication (Kerberos, etc.)
   - `cli/*` - labels related to command-line clients
-  - `community/*` - labels related to issues specific to certain user communities (ATLAS, CMS, etc)
-  - `compute/*` - labels related to compute backends (HTCondor, Kubernetes, Slurm, etc)
-  - `container/*` - labels related to certain container technologies (Docker, Singularity, etc)
-  - `deployment/*` - labels related to deployment on various platforms (AWS, CERN, GKE, etc)
-  - `integration/*` - labels related to integration with other systems (GitLab etc)
-  - `storage/*` - labels related to supported storage systems (Ceph, CVMFS, EOS, NFS, etc)
-  - `system/*` - labels related to internal REANA matters (API, CI, design, docs etc)
-  - `triage/*` - labels related to issue triaging (attributing priority, etc)
-  - `type/*` - labels specifying issue types (bug report, feature enhancement, etc)
+  - `community/*` - labels related to issues specific to certain user communities (ATLAS, CMS, etc.)
+  - `compute/*` - labels related to compute backends (HTCondor, Kubernetes, Slurm, etc.)
+  - `container/*` - labels related to certain container technologies (Docker, Singularity, etc.)
+  - `deployment/*` - labels related to deployment on various platforms (AWS, CERN, GKE, etc.)
+  - `integration/*` - labels related to integration with other systems (GitLab, etc.)
+  - `size/*` - labels related to the estimated complexity of the issues (s - small, m - median, etc.)
+  - `storage/*` - labels related to supported storage systems (Ceph, CVMFS, EOS, NFS, etc.)
+  - `system/*` - labels related to internal REANA matters (API, CI, design, docs etc.)
+  - `triage/*` - labels related to issue triaging (attributing priority, etc.)
+  - `type/*` - labels specifying issue types (bug report, feature enhancement, etc.)
   - `ui/*` - labels related to web user interfaces
-  - `workflow/*` - labels related to specific supported workflow engines (CWL, Snakemake, Yadage, etc)
+  - `workflow/*` - labels related to specific supported workflow engines (CWL, Snakemake, Yadage, etc.)
 
 You can see the list of [all
 labels](https://github.com/reanahub/reana/labels?page=1&sort=name-asc).
