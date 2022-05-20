@@ -22,8 +22,6 @@
 - Communication
 - Kanban
 - Proposals
-- Retrospectives
-- Stand-ups
 
 **Understanding code base**
 - [[Architecture]]
