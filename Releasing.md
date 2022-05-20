@@ -21,6 +21,9 @@ $ grep FROM r*/Dockerfile | awk '{print "docker pull " $NF}' | sort -u | sh
 
 **3.** Optionally, update all dependencies in cluster components:
 
+**Note:** Make sure you are using the same version of Python 
+that is used in cluster components when updating dependencies.
+
 ```console
 $ cd reana-workflow-engine-serial
 $ grep 'pip-compile \-' requirements.txt | awk '{print substr($0,3) " -U"}' | sh
