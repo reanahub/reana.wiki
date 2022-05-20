@@ -43,12 +43,10 @@ are using [click](https://click.palletsprojects.com/).
 ## Black
 
 We are using [Black](https://github.com/psf/black) code formatter. The code
-formatting is checked during CI build.
-
-Please install Black version `19.10b0`:
+formatting is checked during CI build
 
 ```console
-$ pip install --upgrade black==19.10b0
+$ pip install --upgrade black
 ```
 
 ## Imports
