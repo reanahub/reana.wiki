@@ -52,7 +52,7 @@ hand.
 For more information on REANA, please read:
 
 - [Open is not enough](https://doi.org/10.1038/s41567-018-0342-2). *Nature Physics* **15** (2019) 113-119.
-- [Open science: A vision for collaborative, reproducible and reusable researc](https://cerncourier.com/open-science-a-vision-for-collaborative-reproducible-and-reusable-research/). *CERN Courier*, 11 March 2019.
+- [Open science: A vision for collaborative, reproducible and reusable research](https://cerncourier.com/open-science-a-vision-for-collaborative-reproducible-and-reusable-research/). *CERN Courier*, 11 March 2019.
 - [REANA: A system for reusable research data analyses](http://dx.doi.org/10.1051/epjconf/201921406034), *EPJ Web Conf* **214** (2019) 06034.
 - [Scalable declarative HEP analysis workflows for containerised compute clouds](https://doi.org/10.3389/fdata.2021.661501), *Front. Big Data*, 07 May 2021.
 
