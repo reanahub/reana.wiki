@@ -54,5 +54,8 @@ debug code, please see the dedicated [[Debugging]] page.
 
 Congratulations! You have successfully installed REANA from sources, be it in
 production mode or in debug mode. You may now start your REANA developer
-journey by taking up a first small task to practice our [[Developing]]
-processes.
+journey.
+
+If you are part of REANA CERN team, dedicated person from the team will help you with your first task.
+
+If you are an external contributor, [check one of the "good first issues"](https://github.com/search?q=org%3Areanahub+label%3Atype%2Fgoodfirstissue+state%3Aopen).
