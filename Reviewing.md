@@ -21,7 +21,7 @@ differences, but more often they require full testing and attention to details.
 ## Reviewing is an opportunity to share knowledge
 
 In addition to checking the quality of the code, a review is an excellent way of sharing knowledge.
-Found some issue or possible optimization? Add a few more details to educate others in the team.
+Found some issue or possible optimization? Add a few more details to your PR comments to educate others.
 
 ## Make it clear who is reviewing issue or PR
 
