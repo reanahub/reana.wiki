@@ -19,11 +19,11 @@ Researchers (Users) can interact with REANA platform via two different ways:
 
 Summary of core platform components:
 
-- **rest-api (reana-server)**, REST API server, processes and dispatches requests from users to internal REANA services
-- **workflow scheduler**, service responsible for scheduling workflows from different users based on scheduling rules
-- **rest-api (reana-workflow-controller)**, internal REST API responsible for managing workflows (create, start workflows, etc.)
-- **reana-workflow-engine-xxxx**, controls execution of a *single* workflow of some type like Yadage, CWL, Snakemake or Serial
-- **reana-job-controller**, works alongside workflow engine and dispatches workflow jobs to different clusters like Kubernetes, HTCondor or Slurm.
-- **reana-message-broker**, RabbitMQ message broker used for distributing messages for and workflow progress updates
-- **job-status-consumer**, receives update messages from all running workflows via queue, updates database
+- **rest-api (reana-server)**, REST API server, processes and dispatches requests from users to internal REANA services;
+- **workflow scheduler**, service responsible for scheduling workflows from different users based on scheduling rules;
+- **rest-api (reana-workflow-controller)**, internal REST API responsible for managing workflows (create, start workflows, etc.);
+- **reana-workflow-engine-xxxx**, controls execution of a *single* workflow of some type like Yadage, CWL, Snakemake or Serial;
+- **reana-job-controller**, works alongside workflow engine and dispatches workflow jobs to different clusters like Kubernetes, HTCondor or Slurm;
+- **reana-message-broker**, RabbitMQ message broker used for distributing messages for workflows scheduling and progress updates;
+- **job-status-consumer**, receives update messages from all running workflows via queue, updates database;
 - **SQL database (DB)**, depending on a setup, can be connected to REANA from outside, or hosted as part of REANA cluster.
