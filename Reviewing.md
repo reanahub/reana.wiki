@@ -1,4 +1,4 @@
-Thi page summarises our principles and practices when reviewing pull
+This page summarises our principles and practices when reviewing pull
 requests (PRs).
 
 ## Contents
@@ -40,17 +40,19 @@ It allows other team members to see who is responsible for the work.
 If the pull request is not green, it isn't finished. Please always make the Continuous Integration (CI)
 pass first before asking for review.
 
-There are exceptions where a pull request set may be red. For example,
+Note, there are exceptions where a pull request set may be red. For example,
 if implementing some feature requires to touch several REANA cluster
 components, such as `reana-job-controller` and `reana-workflow-controller`, as
-well as some changes to the shared `reana-commons` component. Here it is very
-well possible that a PR to `reana-job-controller` wouldn't be "green" until a
+well as some changes to the shared `reana-commons` component. Here it is possible that a PR to `reana-job-controller` wouldn't be "green" until a
 new version of `reana-commons` is released on PyPI. What we do in these cases
-is the following. We review the pull requests locally, making sure it is working, and
-then we release the approved `reana-commons` on PyPI, and then upgrade PRs for
-each other component of the PR set (i.e. `reana-job-controller` and
-`reana-workflow-controller`) to depend on this newly released `reana-commons`
-version. This should make the two pull requests to pass CI tests.
+is the following:
+
+1. We review the pull requests locally, making sure it is working;
+2. We release the approved `reana-commons` on PyPI;
+3. We upgrade PRs for each other component of the PR set (i.e. `reana-job-controller` or
+`reana-workflow-controller`) to depend on this newly released `reana-commons` version.
+
+This should make the two pull requests to pass CI tests.
 Moreover, the commits will be nicely atomic, declaring that this new
 functionality in `reana-job-controller` is inherently dependent on some
 `reana-commons` version.
