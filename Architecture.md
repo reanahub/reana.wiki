@@ -3,6 +3,7 @@ This page describes high-level architecture of the REANA platform for version **
 ## Contents
 
 1. <a href="#Overview">Overview</a>
+2. <a href="#Workflows">Workflows</a>
 
 ## Overview
 
@@ -27,3 +28,40 @@ Summary of core platform components:
 - **reana-message-broker**, RabbitMQ message broker used for distributing messages for workflows scheduling and progress updates;
 - **job-status-consumer**, receives update messages from all running workflows via queue, updates database;
 - **SQL database (DB)**, depending on a setup, can be connected to REANA from outside, or hosted as part of REANA cluster.
+
+## Workflows
+
+Workflows are the basic units in REANA.
+Each workflow has a name (e.g. `myanalysis`), a run number (e.g. `42`), 
+and is identified with a unique UUID.
+
+The workflow name is the same throughout the analysis lifetime,
+the run number is incremented every time the workflow is run, and the UUID is
+generated each time anew.
+
+It is also possible to restart workflows. In this case, the workflow run number
+is followed by a dot, followed by a restart number.
+
+### Statuses
+
+The workflow run during its execution may take up different statuses, from its
+creation to its conclusion. Below you can find a table of workflow statuses and
+their corresponding values in the database:
+
+| Status name | Value in database |
+| ----------- | :---------------: |
+| created     | 0                 |
+| running     | 1                 |
+| finished    | 2                 |
+| failed      | 3                 |
+| deleted     | 4                 |
+| stopped     | 5                 |
+| queued      | 6                 |
+| pending     | 7                 |
+
+Throughout the workflow lifetime it will transition from one status to another.
+Here is the diagram (and its [drawio
+source](assets/workflow_statuses_transitions.drawio)) of possible transitions
+between different workflow statuses:
+
+![Workflow transitions diagram](assets/workflow_statuses_transitions.png)

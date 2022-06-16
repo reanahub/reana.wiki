@@ -23,7 +23,6 @@
 - [[Build status]]
 - [[Queues]]
 - [[Workflow scheduling]]
-- [[Workflow statuses]]
 
 **Technology tips and tricks**
 - Tips for Docker
