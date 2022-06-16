@@ -18,11 +18,6 @@
 - Integrating
 - [[Releasing]]
 
-**Team practices**
-- Communication
-- Kanban
-- Proposals
-
 **Understanding code base**
 - [[Architecture]]
 - [[Build status]]
