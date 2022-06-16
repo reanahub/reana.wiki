@@ -8,11 +8,11 @@ This wiki is intended for software developers working on the REANA team or
 otherwise contributing to the REANA source code.
 
 If you are a **researcher** interested in using REANA, please see the regular
-[docs.reana.io](https://docs.reana.io) documentation web site instead!
+[docs.reana.io](https://docs.reana.io) documentation website.
 
 If you are a **cluster administrator** interested in deploying REANA on your
-premises, please see the regular [docs.reana.io](https://docs.reana.io)
-documentation web site instead!
+premises, please see [the "Administration" section of docs.reana.io](https://docs.reana.io/administration/)
+documentation website instead.
 
 ## What is REANA?
 
