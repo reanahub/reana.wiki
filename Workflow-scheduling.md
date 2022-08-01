@@ -81,19 +81,11 @@ Currently, REANA supports two scheduling strategies:
 
 - `balanced`, a weighted strategy taking into account existing multi-user workloads and the complexity of incoming workflows.
 
-### FIFO strategy (WIP)
-
-...
-
-### Balanced strategy (WIP)
-
-...
-
-#### Workflow complexity
+### Workflow complexity
 
 Workflow complexity is an internal concept we use in REANA in order to help
-decide which workflow to schedule. It expressed how many jobs the workflow
-would like to start, and how many memory each individual job would consume.
+decide which workflow to schedule when `balanced` strategy is used. 
+It expressed how many jobs the workflow would like to start, and how many memory each individual job would consume.
 
 The workflow complexity value looks symbolically as follows `[(4, 4G), (3,
 2G)]` meaning that when the given workflow starts, it would like to launch 4
@@ -140,9 +132,3 @@ In [5]: reana_server_complexity.REANA_COMPLEXITY_JOBS_MEMORY_LIMIT = '4Gi'
 In [6]: estimate_complexity('serial', reana_yaml)
 Out[6]: [(1, 4294967296.0)]
 ```
-
-## Workflow scheduler (WIP)
-
-Scheduler consumes messages from `workflow-submission` queue, 
-checks if it is possible to start the workflow, and if so, starts it.
-It operates as a separate service in the cluster.
