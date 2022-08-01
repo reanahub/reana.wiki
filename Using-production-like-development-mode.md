@@ -62,11 +62,19 @@ account by doing:
 (reana) $ eval $(reana-dev client-setup-environment)
 ```
 
-After which we can run our first example:
+After which we can run our first example using `reana-dev`:
 
 ```console
 (reana) $ reana-dev run-example -c r-d-helloworld
 ```
+
+Or, use `reana-client` CLI tool and one of the demo examples:
+
+```console
+(reana) $ reana-client run -w helloworld-demo
+```
+
+For more details on reana-client, check our [user documentation](https://docs.reana.io/getting-started/first-example/).
 
 ## One-liner for impatient developers
 
