@@ -1,17 +1,26 @@
 This page summarises our principles and practices when developing code.
 
+## Self-assign to the issue
+
+Issues describe work that needs to be done. Whatever it is a bug to fix or feature to develop.
+When you decided to work on some issue, make sure [you assign yourself to it](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users). 
+It allows team members and collaborators to see who is working on which issue.
+
 ## Development flow
 
+After you know what is your issue, you can proceed to development.
 We develop using the [fork and pull model on GitHub](https://docs.github.com/en/get-started/quickstart/contributing-to-projects).
 Make sure you are comfortable with the model. No need to be an expert, just have a good grasp on it. 
 You can learn more about it from [GitHub documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks).
 
+The development flow looks like this:
+
+1. You create a branch in your fork.
+2. You can freely develop and experiment with your branch.
+3. When you decide that your branch is ready to be merged, you should open PR in one of the REANA repositories.
+4. Someone from REANA team will review it.
+
 Below you can find more details on how we develop code for REANA.
-
-## Self-assign to the issue
-
-When you decided to work on some issue, make sure [you assign yourself to it](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users). 
-It allows team members and collaborators to see who is working on which issue.
 
 ## Debugging
 
