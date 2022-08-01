@@ -39,8 +39,10 @@ The workflow name is the same throughout the analysis lifetime,
 the run number is incremented every time the workflow is run, and the UUID is
 generated each time anew.
 
+The workspace is a place where user stores their files for the workflows. 
+
 It is also possible to restart workflows. In this case, the workflow run number
-is followed by a dot, followed by a restart number.
+is followed by a dot, followed by a restart number. **The workspace is shared between workflow restarts.**
 
 ### Statuses
 
