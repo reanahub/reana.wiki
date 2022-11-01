@@ -28,6 +28,16 @@ $ sudo mkdir /var/reana
 (reana) $ reana-dev cluster-create -m /var/reana:/var/reana
 ```
 
+Note that you can also deploy the cluster in a mode that would disable Kind networking 
+by supplying an option `--disable-default-cni` to the above command. This is 
+useful for working with network policies. You will have to install another CNI 
+provider such as [Calico](https://projectcalico.docs.tigera.io/getting-started/kubernetes/):
+
+```console
+$ kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.2/manifests/tigera-operator.yaml
+$ kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.2/manifests/custom-resources.yaml
+``` 
+
 ## Build cluster components
 
 Now that cluster is created, let's build all the cluster component docker
