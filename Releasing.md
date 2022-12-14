@@ -27,7 +27,7 @@ that is used in cluster components when updating dependencies.
 ```console
 $ cd reana-workflow-engine-serial
 $ grep 'pip-compile \-' requirements.txt | awk '{print substr($0,3) " -U"}' | sh
-$ git commit -a -m 'installation: bumped all dependencies'
+$ git commit -a -m 'installation: bump all dependencies'
 ```
 
 **4.** Make sure the site runs well in production mode with all release branches:
