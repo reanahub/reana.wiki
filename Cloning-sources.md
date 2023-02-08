@@ -100,7 +100,13 @@ command:
 This command clones the repositories from your personal fork and sets up
 `upstream` and `origin` branches accordingly.
 
-If you later want to sync your forks with the `origin`, you can run `reana-dev git-upgrade -c ALL`. This will fetch the `upstream`, merge, and push to your fork.
+If you later want to sync your forks with the `origin`, you can run:
+
+```console
+reana-dev git-upgrade -c ALL
+```
+
+This will fetch the `upstream`, merge, and push to your fork.
 
 ## Next steps
 
