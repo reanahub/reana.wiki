@@ -26,7 +26,7 @@
 
 **Technology tips and tricks**
 - Tips for Docker
-- Tips for Git
+- [[Tips for Git]]
 - [[Tips for Kind]]
 - [[Tips for Kubernetes]]
 - Tips for OpenAPI
