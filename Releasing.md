@@ -77,9 +77,9 @@ $ reana-dev release-docker -c .
 
 **Note.** If needed, remember to build and push the REANA-Job-Controller image with HTCondor and Slurm support.
   ```console
-  $ reana-dev docker-build -c r-j-controller -b COMPUTE_BACKENDS=kubernetes,slurmcern,htcondorcern --no-cache
-  $ docker tag reanahub/reana-job-controller:latest reanahub/reana-job-controller-htcondorcern-slurmcern:0.8.0-alpha.6
-  $ docker push reanahub/reana-job-controller-htcondorcern-slurmcern:0.8.0-alpha.6
+  $ reana-dev docker-build -c r-j-controller -b COMPUTE_BACKENDS=kubernetes,slurmcern,htcondorcern
+  $ docker tag docker.io/reanahub/reana-job-controller:latest docker.io/reanahub/reana-job-controller-htcondorcern-slurmcern:0.9.1-alpha.3
+  $ docker push docker.io/reanahub/reana-job-controller-htcondorcern-slurmcern:0.9.1-alpha.3
   ```
 
 ## Releasing Helm charts
