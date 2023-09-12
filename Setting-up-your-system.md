@@ -3,6 +3,7 @@
 1. <a href="#About">About</a>
 2. <a href="#Linux">Linux</a>
 3. <a href="#macOS">macOS</a>
+4. <a href="#Windows-using-wsl">Windows (Using WSL)</a>
 4. <a href="#Next-steps">Next steps</a>
 
 ## About
@@ -80,6 +81,38 @@ Installing several Python versions can be done via
 ```console
 $ brew install pyenv
 ```
+
+It seems like you want to add instructions for setting up REANA development on Windows using Windows Subsystem for Linux (WSL). Here's how you can add a section for Windows:
+
+## Windows (Using WSL)
+
+Windows Subsystem for Linux (WSL) allows you to run a Linux distribution alongside your Windows installation. This is a good choice for REANA development on Windows.
+
+### Install WSL
+
+1. Open PowerShell or Windows Command Prompt in administrator mode by right-clicking and selecting "Run as administrator."
+
+2. Enter the following command to install WSL:
+
+   ```powershell
+   wsl --install
+   ```
+
+3. Follow the on-screen instructions to complete the installation. This command will enable the Windows Subsystem for Linux feature and download a Linux distribution of your choice from the Microsoft Store.
+
+4. After the installation is complete, you'll need to restart your machine.
+
+5. Once your machine has restarted, open the Microsoft Store and search for a Linux distribution (e.g., Ubuntu) and install it. This will set up your Linux environment on WSL.
+
+6. Launch the Linux distribution you installed from the Start menu or by typing its name in the command prompt.
+
+More information on installing WSL can be found [here](https://learn.microsoft.com/en-us/windows/wsl/install).
+
+### Set Up Development Tools in WSL
+
+After you have WSL installed and a Linux distribution set up, you can follow the <a href="#Linux">Linux instructions</a> mentioned earlier to set up the required development tools for REANA inside your WSL environment.
+
+Remember that with WSL, you have the flexibility to run Linux-based development tools while still using your Windows system.
 
 ## Next steps
 
