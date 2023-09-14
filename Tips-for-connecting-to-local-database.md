@@ -33,5 +33,3 @@ Example:
 ```sql
 SELECT * FROM _reana.my_table;
 ```
-
-These tips should help you connect to the local database. If you encounter any issues or have further questions, please seek assistance from the REANA community.
