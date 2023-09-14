@@ -34,3 +34,4 @@
 - [[Tips for Python]]
 - [[Tips for RabbitMQ]]
 - Tips for SQLAlchemy
+- [[Tips for connecting to local database]]
