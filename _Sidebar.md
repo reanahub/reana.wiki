@@ -15,7 +15,7 @@
 - [[Debugging]]
 - [[Testing]]
 - [[Reviewing]]
-- Integrating
+- [[Integrating]]
 - [[Releasing]]
 
 **Understanding code base**
