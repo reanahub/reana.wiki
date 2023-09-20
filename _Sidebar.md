@@ -10,7 +10,7 @@
 
 **Issue lifecycle**
 - [[Reporting]]
-- Triaging
+- [[Triaging]]
 - [[Developing]]
 - [[Debugging]]
 - [[Testing]]
