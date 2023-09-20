@@ -13,7 +13,7 @@
 - Triaging
 - [[Developing]]
 - [[Debugging]]
-- Testing
+- [[Testing]]
 - [[Reviewing]]
 - Integrating
 - [[Releasing]]
