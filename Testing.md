@@ -1,4 +1,4 @@
-## Use separate virtual environments
+## Using separate virtual environments
 
 When working on unit tests for a REANA cluster component, please always use
 separate terminal window and separate Python virtual environment for each
@@ -38,14 +38,15 @@ $ ./run-tests.sh --check-pytest
 
 Instead of creating virtual environments manually, you can also use the
 `reana-dev` helper script command to run all the tests for one or more
-components automatically.  reana-server. This is mostly useful when reviewing
-code. For example:
+components automatically. This is mostly useful when reviewing code of a
+component without actually working on the implementation or the tests. For
+example:
 
 ```
 $ reana-dev python-unit-tests -c r-j-controller -k
 ```
 
-The command will automatically create `_reana-job-controller` virtual
+The above command will automatically create `_reana-job-controller` virtual
 environment in which the tests will be run. The option `-k` will optionally
 keep the environments after tests are finished for any eventual manual
-inspection.
+inspection and editing.
