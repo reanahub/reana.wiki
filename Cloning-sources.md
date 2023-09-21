@@ -44,16 +44,49 @@ see whether this is still the current version.) Using the same version will
 help to ensure that any `*.pyc` or `.eggs` packages will be the same when
 mounting local file system into the containers, or that we compile proper
 container package dependencies when using `pip-compile` outside of the
-container.
+container. We therefore specify Python 3.8 as the Python version to use for the
+`reana` virtual environment.
 
-We therefore specify Python 3.8 as the Python version to use for the `reana`
-virtual environment:
+To create a virtual environment named `reana` with Python 3.8, follow these steps:
 
-```console
+### Step 1: Install `virtualenvwrapper`
+
+```bash
+$ pip install virtualenvwrapper
+```
+
+### Step 2: Configure `virtualenvwrapper`
+
+Find the location of `virtualenvwrapper.sh` and add it to your shell configuration file (`~/.bashrc` or `~/.zshrc`). You can use the `which` command to locate it:
+
+```bash
+$ which virtualenvwrapper.sh
+```
+
+Once you have the path to `virtualenvwrapper.sh`, add the following line to your shell configuration file and make sure to run it or open a new terminal to apply the changes:
+
+```bash
+$ source /path/to/virtualenvwrapper.sh
+```
+
+Replace `/path/to/virtualenvwrapper.sh` with the actual path you obtained from the `which` command.
+
+### Step 3: Create the `reana` virtual environment with Python 3.8
+
+Now, you can create the `reana` virtual environment with Python 3.8 using `mkvirtualenv`:
+
+```bash
 $ mkvirtualenv reana -p python3.8
-(python) $ python -V
+(reana) $ python -V
+```
+
+You should see output similar to this, indicating that Python 3.8 is in use:
+
+```
 Python 3.8.12
 ```
+
+Now you have a Python virtual environment named "reana" with Python 3.8 set up and ready to use.
 
 ## Install reana-dev helper script
 
