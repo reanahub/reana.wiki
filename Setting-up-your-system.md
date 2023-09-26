@@ -82,8 +82,6 @@ Installing several Python versions can be done via
 $ brew install pyenv
 ```
 
-It seems like you want to add instructions for setting up REANA development on Windows using Windows Subsystem for Linux (WSL). Here's how you can add a section for Windows:
-
 ## Windows (Using WSL)
 
 Windows Subsystem for Linux (WSL) allows you to run a Linux distribution alongside your Windows installation. This is a good choice for REANA development on Windows.
