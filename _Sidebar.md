@@ -28,6 +28,7 @@
 - Tips for Docker
 - [[Tips for Git]]
 - [[Tips for GitLab]]
+- [[Tips for Keycloak]]
 - [[Tips for Kind]]
 - [[Tips for Kubernetes]]
 - Tips for OpenAPI
