@@ -50,6 +50,12 @@ images:
 This may take considerable amount of time the first time. It'll be speedier
 once your local Docker cache is populated with previous layers.
 
+To save some time, you can also build multiple Docker images in parallel:
+
+```console
+(reana) $ reana-dev cluster-build --parallel 8
+```
+
 ## Deploy cluster
 
 The cluster is created and the components build; we can proceed to deploying
