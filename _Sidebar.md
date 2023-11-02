@@ -35,4 +35,4 @@
 - [[Tips for PostgreSQL]]
 - [[Tips for Python]]
 - [[Tips for RabbitMQ]]
-- Tips for SQLAlchemy
+- [[Tips for SQLAlchemy]]
