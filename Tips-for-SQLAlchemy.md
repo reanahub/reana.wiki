@@ -105,7 +105,7 @@ The testing example was taken from [this issue](https://github.com/reanahub/rean
 4. Downgrade the Alembic migration to a previous version (e.g., `ad93dae04483`).
    
    ```bash
-   kubectl exec deployment/reana-server reana-db alembic downgrade ad93dae04483
+   kubectl exec deployment/reana-server -- reana-db alembic downgrade ad93dae04483
    ```
    
    ```sql
