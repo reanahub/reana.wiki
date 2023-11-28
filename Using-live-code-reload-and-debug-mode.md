@@ -37,6 +37,12 @@ allows for live code modifications.
 (reana) $ reana-dev cluster-build --mode debug
 ```
 
+As for the production-like mode, it is possible to build multiple Docker images in parallel:
+
+```console
+(reana) $ reana-dev cluster-build --mode debug --parallel 8
+```
+
 ## Deploy REANA in debug mode
 
 After the cluster is built, we can deploy REANA as follows:
