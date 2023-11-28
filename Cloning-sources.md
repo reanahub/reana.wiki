@@ -111,14 +111,21 @@ Assuming our GitHub user name is `johndoe`, the REANA convention uses
 `upstream` for `github.com/reanahub/some-package` and `origin` for its
 `github.com/johndoe/some-package` fork.
 
-Run the following one-liner to open browser tabs:
+For instance, you can run the following one-liner to open browser tabs in
+Firefox for the manual forking. (You can pass your desired browser via `-b`
+argument, or simply use `open` for macOS.)
 
 ```console
 (reana) $ eval "$(reana-dev git-fork -c ALL -b firefox)"
 ```
 
-You can pass the desired browser command via `-b` argument. For macOS, you can
-simply use `open`.
+Another option, if you have installed the [gh](https://cli.github.com/)
+command-line tool for GitHub, is to fork repositories fully automatically
+without any manual intervention:
+
+```console
+(reana) $ eval "$(reana-dev git-fork -c ALL --automatic)"
+```
 
 ## Clone all repositories
 
