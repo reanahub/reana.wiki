@@ -16,7 +16,7 @@
 
 ```console
 $ cd ~/mysrc/
-$ find . -name Dockerfile -exec grep 'FROM ' {} \; | awk '{print "docker pull " $2;}' | sort -u | sh
+$ find . -name Dockerfile -exec grep 'FROM ' {} \; | awk '{print "docker pull " $2;}' | grep -v BUILDPLATFORM | sort -u | sh
 ```
 
 **3.** Optionally, update all dependencies in cluster components:
