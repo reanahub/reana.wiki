@@ -50,3 +50,18 @@ The above command will automatically create `_reana-job-controller` virtual
 environment in which the tests will be run. The option `-k` will optionally
 keep the environments after tests are finished for any eventual manual
 inspection and editing.
+
+## Common Testing Issues and Solutions
+
+### Issue: `Resource 'api' has no operation 'new_endpoint'`
+
+If you encounter the error `Resource 'api' has no operation 'new_endpoint'` while running a unit test that involves a new endpoint, follow these steps to resolve the issue:
+
+1. Ensure that the new endpoint is included in the OpenAPI spec in both `reana-commons` and the `reana-commons` module in `reana-server`.
+2. Reinstall `reana-commons` with editable (`-e`) mode in your virtual environment:
+
+   ```bash
+   cd reana-commons
+   pip install -e .
+   ```
+3. Retry the unit test after reinstalling reana-commons.
