@@ -51,7 +51,7 @@ environment in which the tests will be run. The option `-k` will optionally
 keep the environments after tests are finished for any eventual manual
 inspection and editing.
 
-## Common Testing Issues and Solutions
+## Common testing issues and solutions
 
 ### Issue: `Resource 'api' has no operation 'new_endpoint'`
 
