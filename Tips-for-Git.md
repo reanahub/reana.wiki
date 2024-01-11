@@ -1,9 +1,9 @@
 ## Contents
 
-1. [Commit style](#commit-style)
+1. [Commit message style](#commit-message-style)
 2. [Merge `maint-x.y` to `master`](#merge-maint-xy-to-master)
 
-### Commit style
+### Commit message style
 
 As of January 1st 2024, we have adopted [conventional
 commits](https://www.conventionalcommits.org/en/v1.0.0/) style, checked via
