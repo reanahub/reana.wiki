@@ -27,7 +27,7 @@ $ reana-dev kind-load-docker-image -c reana-server
 **3.** Deploy the cluster:
 
 ```console
-$ reana-dev cluster-deploy --mode=debug
+$ reana-dev cluster-deploy --admin-email john.doe@example.org --admin-password mysecretpassword --mode debug
 ```
 
 **4.** Add a breakpoint (using [wdb](https://github.com/Kozea/wdb)) for example
