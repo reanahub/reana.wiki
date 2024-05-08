@@ -124,7 +124,7 @@ command-line tool for GitHub, is to fork repositories fully automatically
 without any manual intervention:
 
 ```console
-(reana) $ reana-dev git-fork -c ALL --automatic"
+(reana) $ reana-dev git-fork -c ALL --automatic
 ```
 
 ## Clone all repositories
