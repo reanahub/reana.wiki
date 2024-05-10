@@ -2,6 +2,7 @@
 
 1. <a href="#Delete-all-runtime-pods">Delete all runtime pods</a>
 2. <a href="#Update-image-on-all-nodes">Update image on all nodes</a>
+3. <a href="#Free-node-cache-memory">Free node cache memory</a>
 
 ## Delete all runtime pods
 
@@ -40,4 +41,30 @@ technology, but Podman. In these cases `crictl` can be used:
 
 ```console
 $ for node in $(kubectl get nodes -l reana.io/system=runtimejobs | awk '{print $1;}'); do ssh -q -i ~/.ssh/reana.pem -o StrictHostKeyChecking=no core@$node 'sudo crictl rmi johndoe/myanalysis:latest'; done
+```
+
+## Free node cache memory
+
+If REANA is not starting user jobs due to not having enough memory, even though the cluster seems little used, it could be due to having a lot of buffered/cached memory in cluster nodes.
+
+For example:
+
+```
+$ kubectl top nodes
+reana-aaabbbcccddd-node-82    214m         2%     7312Mi          52%
+```
+
+But:
+
+```
+[core@reana-aaabbbcccddd-node-82 ~]$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       2.1Gi       1.4Gi       5.0Mi        10Gi        11Gi
+Swap:             0B          0B          0B
+```
+
+When this happens, one can force the clean-up of the OS cache by doing `sudo sysctl vm.drop_caches=3` on all nodes, so that cache is flushed and Kubernetes sees the all available memory again:
+
+```
+for node in $(kubectl get nodes --show-labels -o wide | grep -v Disabled | grep runtime | awk '{print $1;}'); do echo "==> $node" && ssh -q -i ~/.ssh/reana.pem -o StrictHostKeyChecking=no core@$node "sudo sysctl vm.drop_caches=3"; done
 ```
