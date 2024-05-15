@@ -43,11 +43,17 @@ As for the production-like mode, it is possible to build multiple Docker images 
 (reana) $ reana-dev cluster-build --mode debug --parallel 8
 ```
 
+Most of the time, you do not need the following 3 images during development: `r-a-krb5,r-a-vomsproxy, r-a-rucio`. Therefore, you can exclude them when building the cluster.
+
+```console
+(reana) $ reana-dev cluster-build --exclude-components=r-a-krb5,r-a-vomsproxy, r-a-rucio --mode debug --parallel 8
+```
+
 ## Deploy REANA in debug mode
 
 After the cluster is built, we can deploy REANA as follows:
 
-```console
+```console$
 (reana) $ reana-dev cluster-deploy --admin-email john.doe@example.org --admin-password mysecretpassword --mode debug
 ```
 
