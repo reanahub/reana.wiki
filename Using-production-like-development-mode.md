@@ -56,12 +56,12 @@ To save some time, you can also build multiple Docker images in parallel:
 (reana) $ reana-dev cluster-build --parallel 8
 ```
 
-Most of the time, you do not need the following 3 images during development: `r-a-krb5,r-a-vomsproxy, r-a-rucio`.
+Most of the time, you do not need the following 3 images during development: `r-a-krb5,r-a-vomsproxy,r-a-rucio`.
 
 Therefore, you can exclude them when building the cluster.
 
 ```console
-(reana) $ reana-dev cluster-build --exclude-components=r-a-krb5,r-a-vomsproxy, r-a-rucio --parallel 8
+(reana) $ reana-dev cluster-build --exclude-components=r-a-krb5,r-a-vomsproxy,r-a-rucio --parallel 8
 ```
 
 ## Deploy cluster
@@ -109,7 +109,7 @@ non-assisted way by using the following one-liner:
 ```console
 (reana) $ reana-dev run-ci -m /var/reana:/var/reana \
             -c r-d-helloworld \
-            --exclude-components=r-a-krb5,r-a-vomsproxy, r-a-rucio \
+            --exclude-components=r-a-krb5,r-a-vomsproxy,r-a-rucio \
             --admin-email john.doe@example.org \
             --admin-password mysecretpassword
 ```
