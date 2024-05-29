@@ -1,8 +1,36 @@
 ## Contents
 
+1. [Configure Personal Access Tokens locally](#configure-personal-access-tokens-locally)
 1. [Configure GitLab integration locally](#configure-gitlab-integration-locally)
 
+## Configure Personal Access Tokens locally
+
+To test the GitLab integration locally on your computer, you can create a PAT (Personal Access Token) on GitLab and manually add it as a secret to REANA.
+
+> [!NOTE]  
+> You can use a PAT to test the REANA-GitLab integration, with the exception of the OAuth authentication flow.
+
+1. On GitLab, go to _Preferences_ -> _Access Tokens_ and create a new token with `api` scope.
+2. Save the token in an environment variable:
+   
+   ```console
+   $ read -s GITLAB_TOKEN
+   # paste token here
+   ```
+3. Add your username and your token to the REANA secrets:
+   
+   ```console
+   $ reana-client secrets-add --env gitlab_user="your_gitlab_username"
+   $ reana-client secrets-add --env gitlab_access_token="$GITLAB_TOKEN"
+   ```
+
+You should now be able to see your GitLab repositories in your REANA profile page.
+
 ## Configure GitLab integration locally
+
+> [!WARNING]  
+> The following instructions cannot be used with GitLab@CERN, as it is not possible to easily create custom applications anymore.
+> However these steps can be useful to test other GitLab instances.
 
 ### Prerequisites
 
