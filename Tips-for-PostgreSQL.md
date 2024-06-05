@@ -69,9 +69,9 @@ eralchemy2 -i 'postgresql+psycopg2://username:password@hostname:port/databasenam
 ```
 
 
-Connecting with default parameters if you did not update any default parameters: (Note that we also specify the `__reana` schema in the options parameter) 
+You can take the following command as reference if you did not update any default db parameters (Note that we also specify the `__reana` schema in the options parameter) 
 ```bash
-eralchemy2 -i 'postgresql+psycopg2://reana:reana@localhost:<local_port>/reana?options=-c%20search_path%3D__reana' -o <your_file_name>
+eralchemy2 -i 'postgresql+psycopg2://reana:reana@localhost:5432/reana?options=-c%20search_path%3D__reana' -o er.png
 ```
 
 
