@@ -3,6 +3,7 @@
 1. <a href="#Accessing-the-database">Accessing the database</a>
 2. <a href="#Exploring-database-structure">Exploring database structure</a>
 3. <a href="#Port-forwarding">Port forwarding</a>
+3. <a href="#Generating-ER-diagram">Generating ER diagram</a>
 
 ### Accessing the database
 
@@ -49,3 +50,30 @@ When connecting to the database via port forwarding, use the following connectio
 | Database            | reana                      |
 
 You can omit specifying a password when connecting locally through port forwarding.
+
+### Generating ER diagram
+
+Reana has a lot of SQL tables whose definitions are located at `reana-db/models.py` and sometimes it can be challenging to have a general overview of the database. ER diagrams help us visualising database tables and their relationships formally.
+
+There is a nice library called `eralchemy2` which helps generating ER diagrams from a given database uri.
+Follow the steps given below to generate the ER diagram for REANA:
+
+1) Install eralchemy2 library 
+```bash
+pip install eralchemy2
+```
+
+2) Generate the ER diagram by specifying the database uri and the output file name: (You can specify png or pdf as an output file extension)
+```bash
+eralchemy2 -i 'postgresql+psycopg2://username:password@hostname:port/databasename' -o <your_file_name>
+```
+
+
+Connecting with default parameters if you did not update any default parameters: (Note that we also specify the `__reana` schema in the options parameter) 
+```bash
+eralchemy2 -i 'postgresql+psycopg2://reana:reana@localhost:<local_port>/reana?options=-c%20search_path%3D__reana' -o <your_file_name>
+```
+
+
+
+
