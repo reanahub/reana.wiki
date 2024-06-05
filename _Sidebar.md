@@ -21,9 +21,10 @@
 **Understanding code base**
 - [[Architecture]]
 - [[Build status]]
+- [[Database tables]]
 - [[Queues]]
 - [[Workflow scheduling]]
-- [[Database Tables]]
+
 
 **Technology tips and tricks**
 - Tips for Docker
