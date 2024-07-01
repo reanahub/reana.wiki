@@ -53,8 +53,14 @@ Most of the time, you do not need the following 3 images during development: `r-
 
 After the cluster is built, we can deploy REANA as follows:
 
-```console$
+```console
 (reana) $ reana-dev cluster-deploy --admin-email john.doe@example.org --admin-password mysecretpassword --mode debug
+```
+
+If you are making changes to components that do not run in the cluster but are executed locally on your computer, such as `reana-client`, you can enable live code reload by installing them in editable mode:
+
+```console
+(reana) $ pip install -e ./reana-client
 ```
 
 ## Using debug mode
