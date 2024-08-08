@@ -55,11 +55,10 @@ $ sudo dnf install helm
 
 The novel part in the REANA development is that we would like to be able to
 comfortably test `reana-client` with any supported Python version that REANA
-users can use, which is 3.6+ at the time of this writing. We can install them
-as follows:
+users can use, which is 3.8+ at this time. We can install them as follows:
 
 ```console
-$ sudo dnf install python36 python37 python38 python39 python310 python311
+$ sudo dnf install python38 python39 python310 python311 python312
 ```
 
 ## macOS

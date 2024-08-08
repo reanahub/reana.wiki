@@ -38,16 +38,17 @@ It is important to select an appropriate Python version to use. When developing
 REANA and using live code reloading and debugging features, it comes handy to
 use the same Python version locally as the one used in the REANA cluster
 components inside the containers. At the time of this writing, it is Python
-version 3.8. (Note that you can verify [reana-server's
+version 3.12. (Note that you can verify [reana-server's
 Dockerfile](https://github.com/reanahub/reana-server/blob/master/Dockerfile) to
 see whether this is still the current version.) Using the same version will
 help to ensure that any `*.pyc` or `.eggs` packages will be the same when
 mounting local file system into the containers, or that we compile proper
 container package dependencies when using `pip-compile` outside of the
-container. We therefore specify Python 3.8 as the Python version to use for the
-`reana` virtual environment.
+container. We therefore specify Python 3.12 as the Python version to use for
+the `reana` virtual environment.
 
-To create a virtual environment named `reana` with Python 3.8, follow these steps:
+To create a virtual environment named `reana` with Python 3.12, follow these
+steps:
 
 ### Step 1: Install `virtualenvwrapper`
 
@@ -71,22 +72,24 @@ $ source /path/to/virtualenvwrapper.sh
 
 Replace `/path/to/virtualenvwrapper.sh` with the actual path you obtained from the `which` command.
 
-### Step 3: Create the `reana` virtual environment with Python 3.8
+### Step 3: Create the `reana` virtual environment with Python 3.12
 
-Now, you can create the `reana` virtual environment with Python 3.8 using `mkvirtualenv`:
+Now, you can create the `reana` virtual environment with Python 3.12 using
+`mkvirtualenv`:
 
 ```bash
-$ mkvirtualenv reana -p python3.8
+$ mkvirtualenv reana -p python3.12
 (reana) $ python -V
 ```
 
-You should see output similar to this, indicating that Python 3.8 is in use:
+You should see output similar to this, indicating that Python 3.12 is in use:
 
 ```
-Python 3.8.12
+Python 3.12.4
 ```
 
-Now you have a Python virtual environment named "reana" with Python 3.8 set up and ready to use.
+Now you have a Python virtual environment named "reana" with Python 3.12 set up
+and ready to use.
 
 ## Install reana-dev helper script
 

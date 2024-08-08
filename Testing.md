@@ -8,12 +8,12 @@ For example:
 
 ```
 $ cd ~/src/reana-server
-$ mkvirtualenv _reana_server -p python3.8
+$ mkvirtualenv _reana_server -p python3.12
 $ pip install --upgrade pip
 $ pip install '.[all]' --upgrade --use-feature=fast-deps
 
 $ cd ~/src/reana-workflow-controller
-$ mkvirtualenv _reana_server -p python3.8
+$ mkvirtualenv _reana_server -p python3.12
 $ pip install --upgrade pip
 $ pip install '.[all]' --upgrade --use-feature=fast-deps
 
