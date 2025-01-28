@@ -34,6 +34,25 @@ cluster doesn't wake up, `kind delete cluster` might be a handy last resort.)
 If `kubectl top nodes` doesn't work for you locally on Kind, it is because you
 need  Kubernetes `metrics-server` installed.  Please follow these steps:
 
+## Install cluster with worker nodes
+
+If you would like to launch the kind cluster with worker nodes to have a more realistic production scenario, you can specify the `--worker-nodes` flag. By this approach, you have not only the control plane but also some worker nodes inside yourlocal kind cluster.
+ 
+An example command to create the cluster with 3 worker nodes could be 
+```console
+$ reana-dev cluster-create -m /var/reana:/var/reana --mode debug --worker-nodes 3
+```
+ 
+You can check that the cluster is indeed created with worker nodes by `kubectl get nodes`.
+```console
+$ kubectl get nodes
+NAME                 STATUS   ROLES           AGE     VERSION
+kind-control-plane   Ready    control-plane   4m30s   v1.30.0
+kind-worker          Ready    <none>          4m7s    v1.30.0
+kind-worker2         Ready    <none>          4m8s    v1.30.0
+kind-worker3         Ready    <none>          4m9s    v1.30.0
+```
+
 ```console
 $ kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
 $ kubectl edit -n kube-system deployment/metrics-server
