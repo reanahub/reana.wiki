@@ -83,8 +83,8 @@ sudo git clean -d -ff -x
 reana-dev docker-build -c r-j-controller -b COMPUTE_BACKENDS=kubernetes,slurmcern,htcondorcern
 docker tag docker.io/reanahub/reana-job-controller:latest docker.io/reanahub/reana-job-controller-htcondorcern-slurmcern:0.95.0-alpha.1
 docker push docker.io/reanahub/reana-job-controller-htcondorcern-slurmcern:0.95.0-alpha.1
-sudo git clean -d -ff -x
 # Compute4PUNCH image
+sudo git clean -d -ff -x
 reana-dev docker-build -c r-j-controller -b COMPUTE_BACKENDS=kubernetes,compute4punch
 docker tag docker.io/reanahub/reana-job-controller:latest docker.io/reanahub/reana-job-controller-compute4punch:0.95.0-alpha.1
 docker push docker.io/reanahub/reana-job-controller-compute4punch:0.95.0-alpha.1
