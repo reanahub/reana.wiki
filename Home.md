@@ -40,7 +40,7 @@ fully encapsulate the computational environment.
 REANA allows researchers to launch multiple analysis runs with various input
 parameters, open interactive Jupyter notebooks on the workspace whilst the
 analysis is running, maintain and compare list of past runs, share results with
-colleagues over the web interface, and more. 
+colleagues over the web interface, and more.
 
 Thanks to the declarative programming approach and the support for multiple workflow engines and multiple
 compute backends, REANA also allows using hybrid computational workflow
@@ -51,10 +51,11 @@ hand.
 
 For more information on REANA, please read:
 
-- [Open is not enough](https://doi.org/10.1038/s41567-018-0342-2). *Nature Physics* **15** (2019) 113-119.
-- [Open science: A vision for collaborative, reproducible and reusable research](https://cerncourier.com/open-science-a-vision-for-collaborative-reproducible-and-reusable-research/). *CERN Courier*, 11 March 2019.
-- [REANA: A system for reusable research data analyses](http://dx.doi.org/10.1051/epjconf/201921406034), *EPJ Web Conf* **214** (2019) 06034.
-- [Scalable declarative HEP analysis workflows for containerised compute clouds](https://doi.org/10.3389/fdata.2021.661501), *Front. Big Data*, 07 May 2021.
+- [Open is not enough](https://doi.org/10.1038/s41567-018-0342-2). _Nature Physics_ **15** (2019) 113-119.
+- [Open science: A vision for collaborative, reproducible and reusable research](https://cerncourier.com/open-science-a-vision-for-collaborative-reproducible-and-reusable-research/). _CERN Courier_, 11 March 2019.
+- [REANA: A system for reusable research data analyses](http://dx.doi.org/10.1051/epjconf/201921406034), _EPJ Web Conf_ **214** (2019) 06034.
+- [Scalable declarative HEP analysis workflows for containerised compute clouds](https://doi.org/10.3389/fdata.2021.661501), _Front. Big Data_, 07 May 2021.
+- [Scalable ATLAS pMSSM computational workflows using containerised REANA reusable analysis platform](https://doi.org/10.1051/epjconf/202429504035), _EPJ Web Conf. 295 (2024) 04035_
 
 ## First steps
 
