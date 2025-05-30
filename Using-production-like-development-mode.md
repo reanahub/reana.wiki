@@ -15,6 +15,21 @@ This page describes how to build REANA cluster from the sources in
 production-like mode, exactly as it would be deployed in production clusters.
 This mode is therefore especially suitable for integration testing.
 
+## Kind vs Colima/K3s
+
+Note that you can use two techniques how to run local Kubernetes cluster for
+development. The `reana-dev` helper script commands have `--kubernetes` command
+line option that allows to specify:
+
+- `kind` to run Kubernetes-in-Docker. This is the default and a good choice for
+  Linux operating systems.
+- `colima/k3s` to run K3s-in-Colima. This is a good option for macOS operating
+  systems.
+
+The guide below assumes that you will run Kind. If you wish to run Colima with
+K3s, please don't forget to add `--kubernetes colima/k3s` to most of the
+`reana-dev` commands below.
+
 ## Create cluster
 
 We start by creating Kubernetes-in-Docker cluster, taking advantage of
@@ -28,15 +43,15 @@ $ sudo mkdir /var/reana
 (reana) $ reana-dev cluster-create -m /var/reana:/var/reana
 ```
 
-Note that you can also deploy the cluster in a mode that would disable Kind networking 
-by supplying an option `--disable-default-cni` to the above command. This is 
-useful for working with network policies. You will have to install another CNI 
+Note that you can also deploy the cluster in a mode that would disable Kind networking
+by supplying an option `--disable-default-cni` to the above command. This is
+useful for working with network policies. You will have to install another CNI
 provider such as [Calico](https://projectcalico.docs.tigera.io/getting-started/kubernetes/):
 
 ```console
-$ kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.2/manifests/tigera-operator.yaml
-$ kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.2/manifests/custom-resources.yaml
-``` 
+kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.2/manifests/tigera-operator.yaml
+kubectl create -f https://raw.githubusercontent.com/projectcalico/calico/v3.24.2/manifests/custom-resources.yaml
+```
 
 ## Build cluster components
 
@@ -105,7 +120,6 @@ For more details on reana-client, check our [user documentation](https://docs.re
 Note that the above steps can be fully automatise and run in a human
 non-assisted way by using the following one-liner:
 
-
 ```console
 (reana) $ reana-dev run-ci -m /var/reana:/var/reana \
             -c r-d-helloworld \
@@ -132,7 +146,7 @@ have to test them all in detail; you'll simply use them progressively later on
 during the REANA developer journey.
 
 Would you be interested in seeing how you can change the code and rebuild and
-redeploy and retest the cluster?  This is also easily possible in
+redeploy and retest the cluster? This is also easily possible in
 production-like development mode, and is covered elsewhere. However, it is
 usually preferred to deploy the cluster in another, more developer-friendly
 mode, described in [[Using live-code-reload and debug mode]].
