@@ -6,32 +6,40 @@ component in order not to mix dependencies.
 
 For example:
 
+```sh
+cd ~/src/reana-server
+mkvirtualenv _reana_server -p python3.12
+pip install --upgrade pip
+pip install '.[all]' --upgrade --use-feature=fast-deps
+
+cd ~/src/reana-workflow-controller
+mkvirtualenv _reana_server -p python3.12
+pip install --upgrade pip
+pip install '.[all]' --upgrade --use-feature=fast-deps
+
+workon _reana_server
+./run-tests.sh
+
+workon _reana_workflow_controller
+./run-tests.sh
 ```
-$ cd ~/src/reana-server
-$ mkvirtualenv _reana_server -p python3.12
-$ pip install --upgrade pip
-$ pip install '.[all]' --upgrade --use-feature=fast-deps
 
-$ cd ~/src/reana-workflow-controller
-$ mkvirtualenv _reana_server -p python3.12
-$ pip install --upgrade pip
-$ pip install '.[all]' --upgrade --use-feature=fast-deps
-
-$ workon _reana_server
-$ ./run-tests.sh
-
-$ workon _reana_workflow_controller
-$ ./run-tests.sh
-```
-
-## Running Python unit tests a component
+## Running Python unit tests of a component
 
 The `run-tests.sh` helper command has an option to run only those kind of tests
 that you are interested in, for example Python tests:
 
+```sh
+workon _reana_server
+./run-tests.sh --check-pytest
 ```
-$ workon _reana_server
-$ ./run-tests.sh --check-pytest
+
+Note that you can use an environment variable `PYTEST_ADDOPTS` to run only
+certain desired tests, for example:
+
+```sh
+PYTEST_ADDOPTS=tests/test_cli.py ./run-tests.sh --check-pytest
+PYTEST_ADDOPTS=tests/test_cli.py::test_export_users ./run-tests.sh --check-pytest
 ```
 
 ## Running all tests for a component
@@ -42,8 +50,8 @@ components automatically. This is mostly useful when reviewing code of a
 component without actually working on the implementation or the tests. For
 example:
 
-```
-$ reana-dev python-unit-tests -c r-j-controller -k
+```sh
+reana-dev python-unit-tests -c r-j-controller -k
 ```
 
 The above command will automatically create `_reana-job-controller` virtual
@@ -55,13 +63,18 @@ inspection and editing.
 
 ### Issue: `Resource 'api' has no operation 'new_endpoint'`
 
-If you encounter the error `Resource 'api' has no operation 'new_endpoint'` while running a unit test that involves a new endpoint, follow these steps to resolve the issue:
+If you encounter the error `Resource 'api' has no operation 'new_endpoint'`
+while running a unit test that involves a new endpoint, follow these steps to
+resolve the issue:
 
-1. Ensure that the new endpoint is included in the OpenAPI spec in both `reana-commons` and the `reana-commons` module in `reana-server`.
-2. Reinstall `reana-commons` with editable (`-e`) mode in your virtual environment:
+1. Ensure that the new endpoint is included in the OpenAPI spec in both
+   `reana-commons` and the `reana-commons` module in `reana-server`.
+2. Reinstall `reana-commons` with editable (`-e`) mode in your virtual
+   environment:
 
    ```bash
    cd reana-commons
    pip install -e .
    ```
+
 3. Retry the unit test after reinstalling reana-commons.
