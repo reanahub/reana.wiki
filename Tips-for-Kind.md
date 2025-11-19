@@ -58,3 +58,23 @@ $ kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/la
 $ kubectl edit -n kube-system deployment/metrics-server
 # Add `--kubelet-insecure-tls` to `spec.template.spec.containers[0].args` and save.
 ```
+
+## Backing up REANA data
+Here are the two ways to back up REANA so you do not lose data on a local kind deployment:
+
+1. Back up the REANA PostgreSQL database. This preserves everything: workflow history, metadata, etc. Firstly, find the DB pod: `kubectl get    pods | grep db`. Exec into it and dump the DB:
+```
+kubectl exec <db-pod> -- \
+  sh -c 'pg_dump -U reana > /tmp/reana_backup.dump'
+``` 
+Then copy it to your machine:
+```
+kubectl cp <db-pod>:/tmp/reana_backup.dump ./reana_backup.dump
+```
+To restore on a new install, copy the file back into the DB p od and run `pg_restore`.
+
+2. Copy workflow workspaces from the kind node. This grabs the raw workflow files exactly as they exist inside the cluster. Workflow files live under: `/var/reana`. This will back up everything, including the DB, i.e. not only workflow workspaces, but also users, messages, etc.
+```
+docker cp kind-control-plane:/var/reana ./reana_workspaces_backup
+```
+You can copy them back into a new cluster later if needed.
