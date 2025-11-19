@@ -71,7 +71,7 @@ Then copy it to your machine:
 ```
 kubectl cp <db-pod>:/tmp/reana_backup.dump ./reana_backup.dump
 ```
-To restore on a new install, copy the file back into the DB p od and run `pg_restore`.
+To restore on a new install, copy the file back into the DB pod and run `pg_restore`.
 
 2. Copy workflow workspaces from the kind node. This grabs the raw workflow files exactly as they exist inside the cluster. Workflow files live under: `/var/reana`. This will back up everything, including the DB, i.e. not only workflow workspaces, but also users, messages, etc.
 ```
