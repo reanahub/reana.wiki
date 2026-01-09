@@ -35,45 +35,28 @@ git commit -a -m 'installation: bump all dependencies'
 ```console
 $ reana-dev git-status -c CLUSTER -c CLIENT -c reana
 $ reana-dev run-ci -m /var/reana:/var/reana \
-     --exclude-components=r-a-krb5,r-a-vomsproxy -c r-d-helloworld \
+     --exclude-components=r-a-krb5,r-a-rucio,r-a-vomsproxy -c r-d-helloworld \
      --admin-email john.doe@example.org --admin-password xxxxxxxxx
 ```
 
 ## Releasing Python packages
 
-**1.** Release the package(s)
-
 ```console
 cd reana-db
 reana-dev git-tag -c .
 reana-dev release-pypi -c .
-git push upstream maint-0.7
-git push upstream tag 0.7.1
+git push upstream tag 0.95.0a3
 ```
 
 ## Releasing Docker images
 
-**1.** Clean your environment
-
 ```console
 cd ~/mysrc/reana-server
 reana-dev git-clean -c .
-```
-
-**2.** Build the image(s)
-
-```console
-reana-dev docker-build -c .
-```
-
-**3.** Tag and release the image(s)
-
-```console
 reana-dev git-tag -c .
 reana-dev release-docker -c .
+git push upstream tag 0.95.0-alpha.3
 ```
-
-**4.** Push branch, tag to upstream and create GitHub release from tag with the content from CHANGES.rst.
 
 **Note.** If needed, remember to build and push the REANA-Job-Controller image with HTCondor and Slurm support.
 
