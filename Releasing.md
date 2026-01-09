@@ -33,8 +33,8 @@ git commit -a -m 'installation: bump all dependencies'
 **4.** Make sure the site runs well in production mode with all release branches:
 
 ```console
-$ reana-dev git-status -c CLUSTER -c CLIENT -c reana
-$ reana-dev run-ci -m /var/reana:/var/reana \
+reana-dev git-status -c CLUSTER -c CLIENT -c reana
+reana-dev run-ci -m /var/reana:/var/reana \
      --exclude-components=r-a-krb5,r-a-rucio,r-a-vomsproxy -c r-d-helloworld \
      --admin-email john.doe@example.org --admin-password xxxxxxxxx
 ```
