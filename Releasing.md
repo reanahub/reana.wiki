@@ -61,16 +61,16 @@ git push upstream tag 0.95.0-alpha.3
 **Note.** If needed, remember to build and push the REANA-Job-Controller image with HTCondor and Slurm support.
 
 ```console
-# CERN image
-sudo git clean -d -ff -x
-reana-dev docker-build -c r-j-controller -b COMPUTE_BACKENDS=kubernetes,slurmcern,htcondorcern
-docker tag docker.io/reanahub/reana-job-controller:latest docker.io/reanahub/reana-job-controller-htcondorcern-slurmcern:0.95.0-alpha.1
-docker push docker.io/reanahub/reana-job-controller-htcondorcern-slurmcern:0.95.0-alpha.1
-# Compute4PUNCH image
-sudo git clean -d -ff -x
-reana-dev docker-build -c r-j-controller -b COMPUTE_BACKENDS=kubernetes,compute4punch
-docker tag docker.io/reanahub/reana-job-controller:latest docker.io/reanahub/reana-job-controller-compute4punch:0.95.0-alpha.1
-docker push docker.io/reanahub/reana-job-controller-compute4punch:0.95.0-alpha.1
+# CERN image (amd64 only, due to HTCondor)
+reana-dev release-docker -c reana-job-controller \
+    --image-name reana-job-controller-htcondorcern-slurmcern \
+    -b COMPUTE_BACKENDS=kubernetes,slurmcern,htcondorcern \
+    --platform linux/amd64
+
+# Compute4PUNCH image (multi-arch, uses default platforms)
+reana-dev release-docker -c reana-job-controller \
+    --image-name reana-job-controller-compute4punch \
+    -b COMPUTE_BACKENDS=kubernetes,compute4punch
 ```
 
 ## Releasing Helm charts
