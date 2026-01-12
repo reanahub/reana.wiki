@@ -55,6 +55,7 @@ cd ~/mysrc/reana-server
 reana-dev git-clean -c .
 reana-dev git-tag -c .
 reana-dev release-docker -c .
+reana-dev release-docker-copy -c .
 git push upstream tag 0.95.0-alpha.3
 ```
 
@@ -66,11 +67,15 @@ reana-dev release-docker -c reana-job-controller \
     --image-name reana-job-controller-htcondorcern-slurmcern \
     -b COMPUTE_BACKENDS=kubernetes,slurmcern,htcondorcern \
     --platform linux/amd64
+reana-dev release-docker-copy -c reana-job-controller \
+    --image-name reana-job-controller-htcondorcern-slurmcern
 
 # Compute4PUNCH image (multi-arch, uses default platforms)
 reana-dev release-docker -c reana-job-controller \
     --image-name reana-job-controller-compute4punch \
     -b COMPUTE_BACKENDS=kubernetes,compute4punch
+reana-dev release-docker-copy -c reana-job-controller \
+    --image-name reana-job-controller-compute4punch
 ```
 
 ## Releasing Helm charts
