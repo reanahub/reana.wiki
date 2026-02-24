@@ -56,6 +56,7 @@ For more information on REANA, please read:
 - [REANA: A system for reusable research data analyses](http://dx.doi.org/10.1051/epjconf/201921406034), _EPJ Web Conf_ **214** (2019) 06034.
 - [Scalable declarative HEP analysis workflows for containerised compute clouds](https://doi.org/10.3389/fdata.2021.661501), _Front. Big Data_, 07 May 2021.
 - [Scalable ATLAS pMSSM computational workflows using containerised REANA reusable analysis platform](https://doi.org/10.1051/epjconf/202429504035), _EPJ Web Conf. 295 (2024) 04035_
+- [Benchmarking massively-parallel Analysis Grand Challenge workflows using Snakemake and REANA](https://doi.org/10.1051/epjconf/202533701168), _EPJ Web Conf. 337 (2025) 01168_
 
 ## First steps
 
