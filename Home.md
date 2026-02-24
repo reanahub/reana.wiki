@@ -51,12 +51,15 @@ hand.
 
 For more information on REANA, please read:
 
+- [Search for computational workflow synergies in reproducible research data analyses in particle physics and life sciences](https://repository.cern/records/6h0hf-7ck72), 14th eScience IEEE International Conference, Amsterdam, Netherlands, 29 October - 1 November 2018.
 - [Open is not enough](https://doi.org/10.1038/s41567-018-0342-2). _Nature Physics_ **15** (2019) 113-119.
 - [Open science: A vision for collaborative, reproducible and reusable research](https://cerncourier.com/open-science-a-vision-for-collaborative-reproducible-and-reusable-research/). _CERN Courier_, 11 March 2019.
+- [Support for HTCondor high-throughput computing workflows in the REANA reusable analysis platform](https://repository.cern/records/4dbhg-08y67), 15th eScience IEEE International Conference, San Diego, United States, 24-27 September 2019.
 - [REANA: A system for reusable research data analyses](http://dx.doi.org/10.1051/epjconf/201921406034), _EPJ Web Conf_ **214** (2019) 06034.
 - [Scalable declarative HEP analysis workflows for containerised compute clouds](https://doi.org/10.3389/fdata.2021.661501), _Front. Big Data_, 07 May 2021.
-- [Scalable ATLAS pMSSM computational workflows using containerised REANA reusable analysis platform](https://doi.org/10.1051/epjconf/202429504035), _EPJ Web Conf. 295 (2024) 04035_
-- [Benchmarking massively-parallel Analysis Grand Challenge workflows using Snakemake and REANA](https://doi.org/10.1051/epjconf/202533701168), _EPJ Web Conf. 337 (2025) 01168_
+- [Facilitating future open data reuse via continuous integration of actionable data analysis examples](https://zenodo.org/records/10263204), PV 2023 Conference, Geneva, Switzerland, 2-4 May 2023.
+- [Scalable ATLAS pMSSM computational workflows using containerised REANA reusable analysis platform](https://doi.org/10.1051/epjconf/202429504035), _EPJ Web Conf._ **295** (2024) 04035
+- [Benchmarking massively-parallel Analysis Grand Challenge workflows using Snakemake and REANA](https://doi.org/10.1051/epjconf/202533701168), _EPJ Web Conf._ **337** (2025) 01168
 
 ## First steps
 
