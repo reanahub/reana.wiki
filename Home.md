@@ -61,6 +61,10 @@ For more information on REANA, please read:
 - [Scalable ATLAS pMSSM computational workflows using containerised REANA reusable analysis platform](https://doi.org/10.1051/epjconf/202429504035), _EPJ Web Conf._ **295** (2024) 04035
 - [Benchmarking massively-parallel Analysis Grand Challenge workflows using Snakemake and REANA](https://doi.org/10.1051/epjconf/202533701168), _EPJ Web Conf._ **337** (2025) 01168
 
+If you would like to cite REANA, please cite our "architecture" paper:
+
+- T. Šimko, L. Heinrich, H. Hirvonsalo, D. Kousidis and D. Rodríguez, "REANA: A system for reusable research data analyses", EPJ Web Conf **214** (2019) 06034. DOI: https://doi.org/10.1051/epjconf/201921406034
+
 ## First steps
 
 If you are new to the REANA development, please see [[Before you start]].
