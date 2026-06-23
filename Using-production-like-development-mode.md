@@ -39,7 +39,6 @@ REANA will store all the user workflows in the Kind cluster, and mounting a
 local directory there will facilitate its inspection.
 
 ```console
-$ sudo mkdir /var/reana
 (reana) $ reana-dev cluster-create -m /var/reana:/var/reana
 ```
 
