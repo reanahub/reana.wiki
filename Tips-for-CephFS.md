@@ -1,5 +1,3 @@
-# Tips for CephFS
-
 This page summarizes the local Rook CephFS workflow used to test REANA against
 a real CSI-backed `ReadWriteMany` filesystem on Kind. The focus is local
 development and storage-behavior validation, not production deployment.
