@@ -1,3 +1,5 @@
+# Tips for CephFS
+
 This page summarizes the local Rook CephFS workflow used to test REANA against
 a real CSI-backed `ReadWriteMany` filesystem on Kind. The focus is local
 development and storage-behavior validation, not production deployment.
@@ -17,6 +19,9 @@ development and storage-behavior validation, not production deployment.
 
 - you already have a running single-node Kind cluster
 - `kubectl`, `kind`, `docker`, and `helm` are installed
+- `reana-dev` is installed if you want to use the convenience
+  `reana-dev cluster-deploy` flow below
+- `reana-client` is installed if you want to use the smoke helpers below
 - you are running the commands below from the root of the `reana` repository
 
 ## 1. Check whether the current cluster underlay can host Ceph OSDs
@@ -164,15 +169,41 @@ shared_storage:
   storage_class_name: rook-cephfs
 ```
 
+This requires a REANA chart revision that already supports
+`infrastructure_storage.storage_class_name`. The local validation here used a
+chart revision newer than `0.95.0-alpha.5`; older chart releases may not
+support this field yet.
+
+The concrete Helm install pattern that was validated locally was:
+
+```console
+$ helm upgrade --install ceph2vol helm/reana \
+  -n ceph2vol-test \
+  --create-namespace \
+  -f my-two-pvc-values.yaml \
+  --set fullnameOverride=ceph2vol \
+  --set secrets.database.user=test \
+  --set secrets.database.password=test \
+  --set secrets.cache.user=test \
+  --set secrets.cache.password=test \
+  --set secrets.message_broker.user=test \
+  --set secrets.message_broker.password=test \
+  --set secrets.reana.REANA_SECRET_KEY=test \
+  --set secrets.opensearch.user=test \
+  --set secrets.opensearch.password=test \
+  --set opensearch.initialAdminPassword=test
+```
+
+If you are validating unreleased controller changes, add the corresponding
+`components.reana_workflow_controller.image` and
+`components.reana_job_controller.image` overrides as needed.
+
 This variant was validated locally on Kind + Rook CephFS. It resulted in two
 distinct bound PVCs, one for infrastructure pods and one for user runtime
 workspaces:
 
 - `ceph2vol-infrastructure-persistent-volume`
 - `ceph2vol-shared-persistent-volume`
-
-This relies on chart support for `infrastructure_storage.storage_class_name`
-in the same way as `shared_storage.storage_class_name`.
 
 The infrastructure pods mounted the infrastructure PVC, while the
 `reana-run-batch` and `reana-run-job` pods mounted the shared PVC. Runtime
@@ -182,7 +213,10 @@ workspaces were owned `1000:0` as expected.
 One caveat when testing multiple REANA releases side by side on the same Kind
 cluster: REANA truncates the release prefix to 13 characters. Use a short,
 unique release name, or set `fullnameOverride`, otherwise cluster-scoped
-resources such as the CVMFS storage class may collide between releases.
+resources such as the CVMFS storage class may collide between releases. In the
+validated example above, `fullnameOverride=ceph2vol` is intentional. A longer
+name such as `reana-cephfs-2vol` would truncate to the same 13-character prefix
+as `reana-cephfs` and collide.
 
 ## 6. `fsGroup` combinations worth exercising on CephFS
 
@@ -221,6 +255,16 @@ shared_storage:
 ## 7. Run the shared-storage smoke
 
 Once REANA is up, use the checked-in non-root smoke workflow:
+
+Before running the smoke helpers, make sure `reana-client` can authenticate to
+the target deployment. If you are not already logged in via the client config,
+export the server URL and access token first:
+
+```console
+$ export REANA_SERVER_URL=https://localhost:30443
+$ export REANA_ACCESS_TOKEN=<your-access-token>
+$ reana-client ping
+```
 
 ```console
 $ scripts/check-shared-storage-fsgroup-smoke.sh
